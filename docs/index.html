@@ -2,33 +2,46 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="게임발굴단의 방송 소재, 기획영상 아이디어, 근거 영상 모음">
+  <meta name="theme-color" content="#2b3fd1">
+  <meta name="apple-mobile-web-app-title" content="발굴단 소재">
   <title>게임발굴단 소재 게시판</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
   <style>
-    :root{color-scheme:light;--paper:#eceef3;--panel:#fff;--ink:#191c33;--muted:#4a5070;--line:#d3d7e3;--cobalt:#2b3fd1;--deep:#1c2a99;--ore:#f2b33d;--pixel:Galmuri11,'Pretendard Variable',monospace}
+    :root{color-scheme:light;--paper:#eceef3;--panel:#fff;--ink:#191c33;--muted:#4a5070;--line:#d3d7e3;--cobalt:#2b3fd1;--deep:#1c2a99;--ore:#f2b33d;--ore-dark:#c98a1c;--pixel:Galmuri11,'Pretendard Variable',monospace}
     *{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-    h1,h2,h3,p,dl,dd{margin:0}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
+    h1,h2,h3,p,dl,dd,ul{margin:0}
     h2,h3{letter-spacing:-.03em;line-height:1.3}
     a{color:var(--cobalt);text-underline-offset:.24em}
+    img{image-rendering:pixelated}
     :focus-visible{outline:3px solid var(--ore);outline-offset:3px}
     [hidden]{display:none!important}
     .wrap{max-width:880px;padding:0 24px;margin-inline:auto}
 
-    /* 타이틀 화면: 픽셀 제목 + 금광석 지층 띠 */
+    /* 타이틀 화면: 로고 + 픽셀 제목 + 출연진 로스터 + 금광석 지층 */
     header{background:var(--cobalt);color:#fff;border-bottom:4px solid var(--ink)}
-    .hero{padding-block:clamp(40px,8vw,88px) 0}
+    .hero{padding-block:clamp(40px,7vw,72px) clamp(32px,5vw,48px)}
+    .title{display:flex;align-items:center;gap:20px}
+    .logo{flex:none;width:64px;height:64px;border-radius:50%;box-shadow:4px 4px 0 var(--deep)}
     h1{font:400 66px/1.15 var(--pixel);letter-spacing:0;text-shadow:4px 4px 0 var(--deep)}
-    .date{font:400 13px/1 var(--pixel);color:#dfe3ff;margin-top:20px;font-variant-numeric:tabular-nums}
-    .strata{height:12px;margin-top:clamp(32px,6vw,56px);background:repeating-linear-gradient(90deg,var(--ore) 0 12px,transparent 12px 24px),var(--deep);box-shadow:0 12px 0 var(--deep)}
+    h1 span{display:inline-block}
+    .date{font:400 13px/1.4 var(--pixel);color:#dfe3ff;margin-top:18px;font-variant-numeric:tabular-nums}
+    .roster{list-style:none;padding:0;display:flex;margin-top:28px}
+    .roster li+li{margin-left:-8px}
+    .roster img{display:block;width:64px;height:64px;background:#fff;border:2px solid var(--ink);border-radius:6px;box-shadow:3px 3px 0 var(--deep);transition:transform .12s}
+    .roster img:hover{transform:translateY(-6px)}
+    .strata{height:24px;background:repeating-linear-gradient(90deg,var(--ore) 0 12px,transparent 12px 24px) top/100% 12px no-repeat,repeating-linear-gradient(90deg,transparent 0 12px,var(--ore-dark) 12px 24px) bottom/100% 12px no-repeat,var(--deep)}
 
-    /* 탭: 게임 메뉴 버튼 */
+    /* 탭: 게임 메뉴 버튼 (모바일에선 하단 탭바) */
     .tabs{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:2px solid var(--ink)}
-    .tabs .wrap{display:flex;gap:10px;overflow-x:auto;padding-block:14px;scrollbar-width:none}
-    nav a{flex:none;display:flex;gap:10px;align-items:center;background:var(--panel);color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:8px 13px;text-decoration:none;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+    .tabs .wrap{display:flex;gap:10px;padding-block:14px}
+    nav a{display:flex;gap:10px;align-items:center;background:var(--panel);color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:8px 13px;text-decoration:none;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
     nav a:hover{background:#fff7e3}
     nav a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
     nav a[aria-current]{background:var(--cobalt);color:#fff}
@@ -36,59 +49,103 @@
 
     main{padding-block:44px 80px}
     main>section{scroll-margin-top:72px}
-    section>h2{font-size:clamp(26px,4vw,34px);font-weight:800}
+    section>h2{font-size:clamp(24px,4vw,34px);font-weight:800}
     .intro,.muted{color:var(--muted)}
-    .intro{margin:8px 0 24px}
+    .intro{margin:6px 0 24px}
 
     /* 소재 목록: 한 판 안에 줄로 쌓는다 */
-    .grid{background:var(--panel);border:2px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--deep)}
+    .grid{background:var(--panel);border:2px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--deep);overflow:hidden}
     details,.resource{border-top:1px solid var(--line)}
     .grid>:first-child{border-top:0}
-    summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:22px 24px}
+    summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:22px 24px}
     summary::-webkit-details-marker{display:none}
-    summary::after{content:'+';grid-column:2;grid-row:1;font:400 22px/1.2 var(--pixel);color:var(--cobalt)}
-    details[open]>summary::after{content:'−'}
-    summary h3{font-size:1.2rem;font-weight:760}
-    summary p{grid-column:1;color:var(--muted)}
+    summary::after{content:'+';grid-column:2;grid-row:1;display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--ink);border-radius:4px;font:400 18px/1 var(--pixel);color:var(--cobalt);background:var(--panel)}
+    details[open]>summary::after{content:'−';background:var(--ore);color:var(--ink)}
+    summary h3{font-size:1.2rem;font-weight:760;align-self:center}
+    summary p{grid-column:1 / -1;color:var(--muted)}
     summary:hover h3{color:var(--cobalt)}
     details[open]{background:#fbfbfd;box-shadow:inset 6px 0 0 var(--ore)}
-    .brief{padding:0 24px 24px}
+    .brief{padding:0 24px 24px;animation:reveal .18s ease-out}
+    @keyframes reveal{from{opacity:0;transform:translateY(-4px)}}
     .brief dl{display:grid;grid-template-columns:8.5em 1fr;gap:14px 20px;border-top:2px dashed var(--line);padding-top:18px}
     dt{font-weight:760;color:var(--cobalt)}
-    .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-weight:700}
+    .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+    .links a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--panel);font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:2px 2px 0 var(--ink)}
+    .links a:hover{background:#eef0ff}
 
     /* 근거 영상 */
     .filters{display:flex;flex-wrap:wrap;gap:12px 20px;margin:0 0 14px}
     label{display:flex;align-items:center;gap:8px;font-weight:700}
-    select{max-width:60vw;font:inherit;font-weight:500;color:var(--ink);background:var(--panel);border:2px solid var(--ink);border-radius:4px;padding:6px 8px}
+    select{max-width:60vw;min-height:40px;font:inherit;font-weight:500;color:var(--ink);background:var(--panel);border:2px solid var(--ink);border-radius:4px;padding:6px 8px}
     .controls-note{margin:0 0 12px;font:400 12px/1 var(--pixel)}
     .resource{padding:18px 24px}
     .resource .muted{font-size:.88rem}
-    .resource h3{font-size:1.06rem;margin:3px 0 6px}
+    .resource h3{font-size:1.06rem;margin:3px 0 8px}
     .resource h3 a{color:var(--ink);text-decoration-color:var(--line)}
     .resource h3 a:hover{color:var(--cobalt);text-decoration-color:currentColor}
-    .metrics{display:inline-block;font:400 12px/1 var(--pixel);background:#eef0ff;color:var(--deep);padding:5px 7px;border-radius:2px;font-variant-numeric:tabular-nums}
+    .metrics{display:inline-block;font:400 12px/1.2 var(--pixel);background:#eef0ff;color:var(--deep);padding:5px 7px;border-radius:2px;font-variant-numeric:tabular-nums}
     .resource p:last-child{font-size:.94rem;margin-top:8px}
 
     @media(max-width:660px){
       .wrap{padding-inline:16px}
-      h1{font-size:44px;text-shadow:3px 3px 0 var(--deep)}
-      summary,.resource{padding:18px 16px}
-      .brief{padding:0 16px 20px}
-      .brief dl{grid-template-columns:1fr;gap:4px}
-      dd+dt{margin-top:10px}
+      .hero{padding-block:28px 24px}
+      .title{gap:12px;align-items:flex-start}
+      .logo{width:44px;height:44px;margin-top:2px;box-shadow:3px 3px 0 var(--deep);image-rendering:auto}
+      h1{font-size:33px;line-height:1.25;text-shadow:3px 3px 0 var(--deep)}
+      .date{font-size:11px;margin-top:12px}
+      .roster{margin-top:18px}
+      .roster li+li{margin-left:-4px}
+      .roster img{width:36px;height:36px;border-radius:4px;box-shadow:2px 2px 0 var(--deep)}
+      .strata{height:16px;background-size:100% 8px,100% 8px;background-image:repeating-linear-gradient(90deg,var(--ore) 0 8px,transparent 8px 16px),repeating-linear-gradient(90deg,transparent 0 8px,var(--ore-dark) 8px 16px)}
+
+      /* 엄지로 누르기 쉬운 하단 탭바 */
+      body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+      .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;border-bottom:0;border-top:2px solid var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+      .tabs .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px}
+      nav a{flex-direction:column;justify-content:center;gap:4px;min-height:60px;padding:6px 2px;font-size:12px;line-height:1.2;text-align:center;box-shadow:2px 2px 0 var(--ink)}
+      nav span{order:-1;font-size:11px}
+
+      main{padding-block:28px 32px}
+      main>section{scroll-margin-top:16px}
+      .intro{margin-bottom:18px;font-size:.94rem}
       .grid{box-shadow:4px 4px 0 var(--deep)}
-      main{padding-top:32px}
+      summary,.resource{padding:18px 16px}
+      summary{gap:6px 12px}
+      summary h3{font-size:1.08rem}
+      summary p{font-size:.94rem}
+      details:not([open]) summary p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+      .brief{padding:0 16px 20px}
+      .brief dl{grid-template-columns:1fr;gap:2px}
+      dd{font-size:.96rem}
+      dd+dt{margin-top:12px}
+      .links a{flex:1 1 auto;justify-content:center}
+      .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+      label{flex-direction:column;align-items:stretch;gap:4px;font-size:.86rem}
+      select{max-width:none;width:100%}
     }
+    @media(prefers-reduced-motion:reduce){.brief{animation:none}.roster img{transition:none}}
   </style>
 </head>
 <body>
   <header>
-    <div class="wrap">
-      <div class="hero">
-        <h1>게임발굴단 소재 게시판</h1>
-        <p class="date">2026년 11월 30일 갱신 · 한국 시간</p>
+    <div class="wrap hero">
+      <div class="title">
+        <img class="logo" src="img/logo.png" alt="" width="64" height="64">
+        <h1>게임발굴단 <span>소재 게시판</span></h1>
       </div>
+      <p class="date">2026년 11월 30일 갱신 · 한국 시간</p>
+      <ul class="roster" aria-label="발굴단원">
+        <li><img src="img/nopd.png" alt="노피디" title="노피디" width="64" height="64"></li>
+        <li><img src="img/rumo.png" alt="루모" title="루모" width="64" height="64"></li>
+        <li><img src="img/sonyahee.png" alt="손야희" title="손야희" width="64" height="64"></li>
+        <li><img src="img/wizzlo.png" alt="위즐로" title="위즐로" width="64" height="64"></li>
+        <li><img src="img/yujeonggun.png" alt="유정군" title="유정군" width="64" height="64"></li>
+        <li><img src="img/isop.png" alt="이솝" title="이솝" width="64" height="64"></li>
+        <li><img src="img/jeonghyeokjin.png" alt="정혁진" title="정혁진" width="64" height="64"></li>
+        <li><img src="img/jiji.png" alt="지지" title="지지" width="64" height="64"></li>
+        <li><img src="img/chuljangman.png" alt="출장맨" title="출장맨" width="64" height="64"></li>
+        <li><img src="img/clark.png" alt="클라크" title="클라크" width="64" height="64"></li>
+      </ul>
     </div>
     <div class="strata" aria-hidden="true"></div>
   </header>
