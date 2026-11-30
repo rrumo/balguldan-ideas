@@ -6,49 +6,80 @@
   <meta name="description" content="게임발굴단의 방송 소재, 기획영상 아이디어, 근거 영상 모음">
   <title>게임발굴단 소재 게시판</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
   <style>
-    :root{color-scheme:light;--paper:#f6f5ef;--card:#fff;--ink:#20251e;--muted:#4c584a;--line:#d8ded3;--green:#24563c;--wash:#e6efdf}
+    :root{color-scheme:light;--paper:#eceef3;--panel:#fff;--ink:#191c33;--muted:#4a5070;--line:#d3d7e3;--cobalt:#2b3fd1;--deep:#1c2a99;--ore:#f2b33d;--pixel:Galmuri11,'Pretendard Variable',monospace}
     *{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
     h1,h2,h3,p,dl,dd{margin:0}
-    h1,h2,h3{letter-spacing:-.035em;line-height:1.24}
-    a{color:var(--green);text-underline-offset:.24em}
-    :focus-visible{outline:3px solid #15623d;outline-offset:4px}
+    h2,h3{letter-spacing:-.03em;line-height:1.3}
+    a{color:var(--cobalt);text-underline-offset:.24em}
+    :focus-visible{outline:3px solid var(--ore);outline-offset:3px}
     [hidden]{display:none!important}
-    .wrap{max-width:1040px;padding:0 24px;margin-inline:auto}
-    header{background:var(--wash);border-bottom:1px solid var(--line)}
-    .hero{padding-block:clamp(36px,7vw,76px) 34px}
-    h1{font-size:clamp(34px,6vw,63px);font-weight:800;line-height:1.1}
-    .date{color:var(--green);font-weight:700;margin-top:16px;font-variant-numeric:tabular-nums}
-    nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0}
-    nav a{display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:9px 13px;text-decoration:none;color:var(--ink);font-weight:650}
-    nav a[aria-current]{color:white;background:var(--green);border-color:var(--green)}
-    nav span{font-size:.84em;font-variant-numeric:tabular-nums}
-    main{padding-block:32px 60px}
-    section>h2{font-size:clamp(25px,4vw,36px);margin-bottom:16px}
+    .wrap{max-width:880px;padding:0 24px;margin-inline:auto}
+
+    /* 타이틀 화면: 픽셀 제목 + 금광석 지층 띠 */
+    header{background:var(--cobalt);color:#fff;border-bottom:4px solid var(--ink)}
+    .hero{padding-block:clamp(40px,8vw,88px) 0}
+    h1{font:400 66px/1.15 var(--pixel);letter-spacing:0;text-shadow:4px 4px 0 var(--deep)}
+    .date{font:400 13px/1 var(--pixel);color:#dfe3ff;margin-top:20px;font-variant-numeric:tabular-nums}
+    .strata{height:12px;margin-top:clamp(32px,6vw,56px);background:repeating-linear-gradient(90deg,var(--ore) 0 12px,transparent 12px 24px),var(--deep);box-shadow:0 12px 0 var(--deep)}
+
+    /* 탭: 게임 메뉴 버튼 */
+    .tabs{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:2px solid var(--ink)}
+    .tabs .wrap{display:flex;gap:10px;overflow-x:auto;padding-block:14px;scrollbar-width:none}
+    nav a{flex:none;display:flex;gap:10px;align-items:center;background:var(--panel);color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:8px 13px;text-decoration:none;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+    nav a:hover{background:#fff7e3}
+    nav a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+    nav a[aria-current]{background:var(--cobalt);color:#fff}
+    nav span{font:400 11px/1 var(--pixel);background:var(--ore);color:var(--ink);padding:4px 6px;border-radius:2px;font-variant-numeric:tabular-nums}
+
+    main{padding-block:44px 80px}
+    main>section{scroll-margin-top:72px}
+    section>h2{font-size:clamp(26px,4vw,34px);font-weight:800}
     .intro,.muted{color:var(--muted)}
-    .intro{max-width:760px;margin-bottom:21px}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
-    details,.resource{background:var(--card);border:1px solid var(--line);border-radius:11px}
-    details:first-child{border-top:3px solid var(--green)}
-    summary{cursor:pointer;padding:18px 20px 16px}
-    summary h3{display:inline;font-size:1.26rem;font-weight:760}
-    summary p{margin:9px 0 0;color:var(--muted)}
-    summary:hover h3{text-decoration:underline;text-underline-offset:.2em}
-    .brief{padding:0 20px 18px}
-    .brief dl{border-top:1px solid var(--line);padding-top:13px}
-    dt{color:var(--green);font-weight:730;margin-top:10px}
-    dd+dt{margin-top:14px}
-    .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;font-weight:650}
-    .filters{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 17px}
-    label{display:flex;align-items:center;gap:8px}
-    select{max-width:55vw;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px}
-    .resource{padding:16px 19px}
-    .resource h3{font-size:1.08rem;margin:5px 0}
-    .resource p{font-size:.92rem;margin-top:5px}
-    .metrics{color:var(--green);font-variant-numeric:tabular-nums;font-weight:650}
-    .controls-note{margin:0 0 12px}
-    @media(max-width:660px){.wrap{padding-inline:16px}.grid{grid-template-columns:1fr}nav a{padding:7px 9px}main{padding-top:24px}}
+    .intro{margin:8px 0 24px}
+
+    /* 소재 목록: 한 판 안에 줄로 쌓는다 */
+    .grid{background:var(--panel);border:2px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--deep)}
+    details,.resource{border-top:1px solid var(--line)}
+    .grid>:first-child{border-top:0}
+    summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:22px 24px}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'+';grid-column:2;grid-row:1;font:400 22px/1.2 var(--pixel);color:var(--cobalt)}
+    details[open]>summary::after{content:'−'}
+    summary h3{font-size:1.2rem;font-weight:760}
+    summary p{grid-column:1;color:var(--muted)}
+    summary:hover h3{color:var(--cobalt)}
+    details[open]{background:#fbfbfd;box-shadow:inset 6px 0 0 var(--ore)}
+    .brief{padding:0 24px 24px}
+    .brief dl{display:grid;grid-template-columns:8.5em 1fr;gap:14px 20px;border-top:2px dashed var(--line);padding-top:18px}
+    dt{font-weight:760;color:var(--cobalt)}
+    .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-weight:700}
+
+    /* 근거 영상 */
+    .filters{display:flex;flex-wrap:wrap;gap:12px 20px;margin:0 0 14px}
+    label{display:flex;align-items:center;gap:8px;font-weight:700}
+    select{max-width:60vw;font:inherit;font-weight:500;color:var(--ink);background:var(--panel);border:2px solid var(--ink);border-radius:4px;padding:6px 8px}
+    .controls-note{margin:0 0 12px;font:400 12px/1 var(--pixel)}
+    .resource{padding:18px 24px}
+    .resource .muted{font-size:.88rem}
+    .resource h3{font-size:1.06rem;margin:3px 0 6px}
+    .resource h3 a{color:var(--ink);text-decoration-color:var(--line)}
+    .resource h3 a:hover{color:var(--cobalt);text-decoration-color:currentColor}
+    .metrics{display:inline-block;font:400 12px/1 var(--pixel);background:#eef0ff;color:var(--deep);padding:5px 7px;border-radius:2px;font-variant-numeric:tabular-nums}
+    .resource p:last-child{font-size:.94rem;margin-top:8px}
+
+    @media(max-width:660px){
+      .wrap{padding-inline:16px}
+      h1{font-size:44px;text-shadow:3px 3px 0 var(--deep)}
+      summary,.resource{padding:18px 16px}
+      .brief{padding:0 16px 20px}
+      .brief dl{grid-template-columns:1fr;gap:4px}
+      dd+dt{margin-top:10px}
+      .grid{box-shadow:4px 4px 0 var(--deep)}
+      main{padding-top:32px}
+    }
   </style>
 </head>
 <body>
@@ -58,9 +89,10 @@
         <h1>게임발굴단 소재 게시판</h1>
         <p class="date">__DATE__</p>
       </div>
-      <nav aria-label="게시판 메뉴">__NAV__</nav>
     </div>
+    <div class="strata" aria-hidden="true"></div>
   </header>
+  <nav class="tabs" aria-label="게시판 메뉴"><div class="wrap">__NAV__</div></nav>
   <main class="wrap">__SECTIONS__</main>
   <script>
     const menu = [...document.querySelectorAll('nav a')];
