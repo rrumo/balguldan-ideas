@@ -5,7 +5,7 @@
     "items": [
       {
         "title": "파랜드 택틱스가 돌아온다면, 제발 그대로 둬야 할 것",
-        "concept": "메인 15~20분. 각자 원작의 캐릭터·음악·전투 중 하나를 ‘절대 건들지 마’로 지명하고, 현대판에선 꼭 고쳤으면 하는 불편도 하나씩 가져온다. 마지막에 지금 처음 하는 패널에게도 통하는지 물어본다.",
+        "concept": "각자 원작의 캐릭터·음악·전투 중 하나를 ‘절대 건들지 마’로 지명하고, 현대판에선 꼭 고쳤으면 하는 불편도 하나씩 가져온다. 마지막에 지금 처음 하는 패널에게도 통하는지 물어본다.",
         "sourceUrl": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
         "pastCoverage": "9월 16일 창세기전 리마스터 편은 출시작 변화와 개발 이야기를 다뤘다. 이번 편은 파랜드 택틱스에서 패널이 지킬 것과 고칠 것을 정하는 설계 토론이다.",
         "brief": {
@@ -27,11 +27,31 @@
             "label": "공식 발표 보도",
             "url": "https://en.gamespark.jp/article/2026/11/23/2603.html"
           }
-        ]
+        ],
+        "id": "farland-remake",
+        "slot": "메인",
+        "minutes": "15-20",
+        "priority": 1,
+        "status": "후보",
+        "panel": [
+          "노피디",
+          "손야희",
+          "루모"
+        ],
+        "panelReason": "노피디가 원작에서 지킬 것과 고칠 것을 하나씩 받고, 손야희와 루모가 같은 화면을 보고 각자 의견을 낸다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=fEQjKmMCl8I"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
+          "views": 305501,
+          "comments": 443,
+          "multipleOfMedian": 8.4
+        }
       },
       {
         "title": "산 게임이 서버 종료로 실행조차 안 된다면",
-        "concept": "메인 12~15분. 엑조프라이멀을 출발점으로, 유료 온라인 게임이 문을 닫을 때 유저가 기대하는 최소한을 오프라인 모드·커뮤니티 서버·충분한 사전 공지 중에서 고른다.",
+        "concept": "엑조프라이멀을 출발점으로, 유료 온라인 게임이 문을 닫을 때 유저가 기대하는 최소한을 오프라인 모드·커뮤니티 서버·충분한 사전 공지 중에서 고른다.",
         "sourceUrl": "https://info.exoprimal.com/ko-kr/pages/important_261125_001/",
         "pastCoverage": "기존 기록에 모바일 게임 서비스 종료 쇼츠(9월 28일)가 있다. 이번에는 콘솔·PC 유료 게임에서 어떤 기능을 남길 수 있느냐를 구체적인 선택지로 토론한다.",
         "brief": {
@@ -50,11 +70,23 @@
             "label": "커뮤니티 반응",
             "url": "https://www.reddit.com/r/pcgaming/comments/1y4v84g/end_of_service_announcement_exoprimal_information/"
           }
-        ]
+        ],
+        "id": "paid-game-server-shutdown",
+        "slot": "메인",
+        "minutes": "12-15",
+        "priority": 2,
+        "status": "후보",
+        "panel": [
+          "출장맨",
+          "유정군",
+          "이솝"
+        ],
+        "panelReason": "출장맨이 상황을 설명하고, 유정군과 이솝은 구매자와 제작사 관점에서 최소 조건을 하나씩 고른다.",
+        "evidenceUrls": []
       },
       {
         "title": "GTA6 나온 뒤, 각자 진짜로 켠 게임은 뭐였나",
-        "concept": "오프닝 8~10분. 출시 전 GTA6에 관심 없다고 했던 멤버들도 최근 7일 실제로 켠 게임과 이유를 공개한다. GTA6를 한 사람은 어떤 순간에 계속했고, 다른 게임을 택한 사람은 무엇 때문에 돌아갔는지 비교한다.",
+        "concept": "출시 전 GTA6에 관심 없다고 했던 멤버들도 최근 7일 실제로 켠 게임과 이유를 공개한다. GTA6를 한 사람은 어떤 순간에 계속했고, 다른 게임을 택한 사람은 무엇 때문에 돌아갔는지 비교한다.",
         "sourceUrl": "https://www.youtube.com/watch?v=hMqMPffRJaM",
         "pastCoverage": "9월 13일 ‘GTA6 관심없는 사람들 모였습니다’는 발매 전 취향 토크였다. 이번에는 발매 후 각자 직접 선택한 게임과 남은 플레이 시간을 보여주는 후속편이다.",
         "brief": {
@@ -76,11 +108,31 @@
             "label": "게임백반 비교 영상",
             "url": "https://www.youtube.com/watch?v=RkmKWZgJ3QA"
           }
-        ]
+        ],
+        "id": "gta6-playtime-followup",
+        "slot": "오프닝",
+        "minutes": "8-10",
+        "priority": 3,
+        "status": "후보",
+        "panel": [
+          "노피디",
+          "손야희",
+          "지지"
+        ],
+        "panelReason": "노피디가 일주일 플레이 기록을 한 명씩 공개하며 손야희와 지지의 선택을 비교한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=hMqMPffRJaM",
+          "https://www.youtube.com/watch?v=RkmKWZgJ3QA"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=hMqMPffRJaM",
+          "views": 94034,
+          "comments": 262
+        }
       },
       {
         "title": "스팀 10년 명예의 전당, 2026년 지금 다시 깔 게임은?",
-        "concept": "참여 코너 10~12분. 스팀 어워드 10주년을 계기로 각자 역대 수상작 중 하나를 고른다. 심사 기준은 ‘첫 플레이의 충격’과 ‘지금 다시 켤 게임’ 두 개다.",
+        "concept": "스팀 어워드 10주년을 계기로 각자 역대 수상작 중 하나를 고른다. 심사 기준은 ‘첫 플레이의 충격’과 ‘지금 다시 켤 게임’ 두 개다.",
         "sourceUrl": "https://store.steampowered.com/steamawards/nominations/2026",
         "pastCoverage": "기존 파판6 토크는 단일 작품의 매력을 다뤘다. 이번엔 여러 후보에 서로 다른 두 표를 던지는 순위 없이 진행하는 패널 토론이다.",
         "brief": {
@@ -99,11 +151,30 @@
             "label": "스팀 관심 비교 영상",
             "url": "https://www.youtube.com/watch?v=0vDoLWz0noE"
           }
-        ]
+        ],
+        "id": "steam-decade-reinstall",
+        "slot": "참여 코너",
+        "minutes": "10-12",
+        "priority": 4,
+        "status": "후보",
+        "panel": [
+          "위즐로",
+          "루모",
+          "클라크"
+        ],
+        "panelReason": "위즐로가 기준 두 가지를 제시하고, 루모와 클라크는 재설치할 작품을 각자 골라 이유를 밝힌다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=0vDoLWz0noE"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=0vDoLWz0noE",
+          "views": 77351,
+          "comments": 34
+        }
       },
       {
         "title": "바이오웨어가 남긴 RPG의 재미, 지금도 어디서 찾을 수 있나",
-        "concept": "토크 12~15분. EA 공지를 짧게 전한 뒤, 멤버들이 좋아한 바이오웨어식 기능을 동료 관계·선택의 후폭풍·퀘스트 구조 중 하나씩 고른다. 그 감각을 남긴 후속 작품을 각자 한 편씩 추천한다.",
+        "concept": "EA 공지를 짧게 전한 뒤, 멤버들이 좋아한 바이오웨어식 기능을 동료 관계·선택의 후폭풍·퀘스트 구조 중 하나씩 고른다. 그 감각을 남긴 후속 작품을 각자 한 편씩 추천한다.",
         "sourceUrl": "https://www.ea.com/news/bioware-update",
         "pastCoverage": "10월 18일 AAA 게임 재미 저하 토크는 산업 전반을 봤다. 이번 편은 한 스튜디오의 구체적인 RPG 설계와 지금 해볼 작품 추천에 초점을 둔다.",
         "brief": {
@@ -122,7 +193,26 @@
             "label": "겜밤 비교 영상",
             "url": "https://www.youtube.com/watch?v=SJIzpcHC7UY"
           }
-        ]
+        ],
+        "id": "bioware-rpg-legacy",
+        "slot": "토크",
+        "minutes": "12-15",
+        "priority": 5,
+        "status": "후보",
+        "panel": [
+          "이솝",
+          "위즐로",
+          "정혁진"
+        ],
+        "panelReason": "이솝이 동료, 위즐로가 선택의 여파, 정혁진이 퀘스트를 맡고 서로 구체적인 사례와 추천작을 비교한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=SJIzpcHC7UY"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=SJIzpcHC7UY",
+          "views": 81881,
+          "comments": 242
+        }
       },
       {
         "category": "weekly",
@@ -136,6 +226,26 @@
           "repurposeAs": [
             "세 사람의 연말 장바구니 공개"
           ]
+        },
+        "id": "december-one-game",
+        "slot": "오프닝",
+        "minutes": "8-10",
+        "priority": 6,
+        "status": "후보",
+        "panel": [
+          "출장맨",
+          "루모",
+          "지지"
+        ],
+        "panelReason": "출장맨이 10시간 제한을 제시하고, 루모와 지지가 다른 일정으로 장바구니를 짠다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
+          "https://www.youtube.com/watch?v=TedvCV1soy8"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
+          "views": 36196,
+          "comments": 31
         }
       },
       {
@@ -150,6 +260,25 @@
           "repurposeAs": [
             "몬헌 팬 세 명의 서로 다른 필수 조건"
           ]
+        },
+        "id": "monster-hunter-identity",
+        "slot": "토크",
+        "minutes": "10-15",
+        "priority": 7,
+        "status": "후보",
+        "panel": [
+          "노피디",
+          "손야희",
+          "루모"
+        ],
+        "panelReason": "노피디가 작품을 구분해 소개하고, 손야희와 루모가 시리즈에서 지킬 요소를 따로 정한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=ezSCtRt0jso"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=ezSCtRt0jso",
+          "views": 188895,
+          "comments": 220
         }
       },
       {
@@ -164,6 +293,25 @@
           "repurposeAs": [
             "패키지 vs 카트리지 즉석 고르기"
           ]
+        },
+        "id": "retro-store-choices",
+        "slot": "참여 코너",
+        "minutes": "8-12",
+        "priority": 8,
+        "status": "후보",
+        "panel": [
+          "손야희",
+          "유정군"
+        ],
+        "panelReason": "두 사람이 소장용과 플레이용을 먼저 고른 뒤 선택이 겹치는지 공개한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=xFXo6HkTXWc",
+          "https://www.youtube.com/watch?v=xgtdMZ2AtJY"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=xFXo6HkTXWc",
+          "views": 101317,
+          "comments": 134
         }
       },
       {
@@ -178,6 +326,25 @@
           "repurposeAs": [
             "내가 더 좋아한 쪽은 무엇이었나"
           ]
+        },
+        "id": "sakura-wars-genre-mix",
+        "slot": "토크",
+        "minutes": "10-12",
+        "priority": 9,
+        "status": "후보",
+        "panel": [
+          "위즐로",
+          "이솝",
+          "손야희"
+        ],
+        "panelReason": "위즐로가 사례를 소개하고, 이솝과 손야희가 어느 요소를 빼면 작품이 달라지는지 변론한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=0u7YWKeCqzc"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=0u7YWKeCqzc",
+          "views": 84228,
+          "comments": 130
         }
       },
       {
@@ -192,6 +359,25 @@
           "repurposeAs": [
             "좋다고 샀는데 안 쓰는 기능 1개"
           ]
+        },
+        "id": "controller-switch-moment",
+        "slot": "토크",
+        "minutes": "10-12",
+        "priority": 10,
+        "status": "후보",
+        "panel": [
+          "출장맨",
+          "위즐로",
+          "노피디"
+        ],
+        "panelReason": "기존 첫 패드 토크 출연 조합의 세 사람이 사용 환경과 패드를 바꾼 계기를 다시 비교한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=A4o9I7F73t8"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=A4o9I7F73t8",
+          "views": 11830,
+          "comments": 53
         }
       },
       {
@@ -205,7 +391,27 @@
           "howToAction": "촬영 허가를 받은 매장 한 곳에서 각자 후보 3개를 고른다. 엔딩에 걸리는 시간이 길면 첫 30분 점수로 판단한다.",
           "repurposeAs": [
             "두 출연자가 무엇을 집었는지 가격 공개"
-          ]
+          ],
+          "differentiator": "같은 예산, 같은 매장에서 고르고 실제로 플레이해 구매 이유를 확인한다."
+        },
+        "id": "retro-shop-budget",
+        "slot": "기획",
+        "minutes": "12-18",
+        "priority": 1,
+        "status": "후보",
+        "panel": [
+          "손야희",
+          "유정군"
+        ],
+        "panelReason": "예산과 구매 조건을 동일하게 두고 각자 고른 한 작품을 체험한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=xgtdMZ2AtJY",
+          "https://www.youtube.com/watch?v=xFXo6HkTXWc"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=xgtdMZ2AtJY",
+          "views": 112181,
+          "comments": 75
         }
       },
       {
@@ -219,8 +425,20 @@
           "howToAction": "동일 연도의 잡지를 두 권 준비하고, 공개가 가능한 부분만 화면에 짧게 제시한다. 선택 이유를 먼저 녹화한다.",
           "repurposeAs": [
             "게임 광고 한 줄과 플레이 직후 리액션"
-          ]
-        }
+          ],
+          "differentiator": "현재 평가를 가리고 당시 기사와 광고만으로 선택을 진행한다."
+        },
+        "id": "choose-game-from-magazine",
+        "slot": "기획",
+        "minutes": "12-18",
+        "priority": 2,
+        "status": "후보",
+        "panel": [
+          "위즐로",
+          "이솝"
+        ],
+        "panelReason": "한 명은 잡지에 나온 정보로 추천하고, 다른 한 명은 첫 플레이 뒤 추천 이유를 검증한다.",
+        "evidenceUrls": []
       },
       {
         "category": "feature",
@@ -234,6 +452,26 @@
           "repurposeAs": [
             "90분 뒤 가장 예상이 빗나간 게임"
           ]
+        },
+        "id": "korean-indie-90-minutes",
+        "slot": "기획",
+        "minutes": "15-22",
+        "priority": 3,
+        "status": "후보",
+        "panel": [
+          "루모",
+          "지지",
+          "정혁진"
+        ],
+        "panelReason": "세 사람이 다른 한 편씩 맡아 같은 기준표로 90분 체험을 기록한 뒤 비교한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=8myrcGaeg0A",
+          "https://www.youtube.com/watch?v=0icT5mlrbm8"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=8myrcGaeg0A",
+          "views": 116964,
+          "comments": 74
         }
       },
       {
@@ -247,8 +485,21 @@
           "howToAction": "과거 시연 멘트 3개를 골라 같은 패널의 본편 플레이를 붙인다. 본편 미출시작은 시연 평가만 표시한다.",
           "repurposeAs": [
             "예전 멘트와 현재 평가가 뒤집힌 순간"
-          ]
-        }
+          ],
+          "differentiator": "행사에서 실제로 했던 말과 본편 플레이 결과를 나란히 보여준다."
+        },
+        "id": "demo-vs-retail",
+        "slot": "기획",
+        "minutes": "12-18",
+        "priority": 4,
+        "status": "후보",
+        "panel": [
+          "노피디",
+          "루모",
+          "손야희"
+        ],
+        "panelReason": "노피디가 현장 멘트를 찾아오고, 루모와 손야희가 실제 본편을 확보할 수 있는 타이틀의 비교를 맡는다.",
+        "evidenceUrls": []
       },
       {
         "category": "feature",
@@ -261,7 +512,28 @@
           "howToAction": "콘솔 한 대라도 순차 촬영할 수 있게 동일 세이브·시간대 조건을 정하고, 미션 스포일러가 적은 위치를 택한다.",
           "repurposeAs": [
             "가장 뜻밖의 행동과 결과를 한 화면에 비교"
-          ]
+          ],
+          "differentiator": "플레이어 셋을 같은 시작점에 놓고 각자 한 행동의 결과를 비교한다."
+        },
+        "id": "gta6-same-location",
+        "slot": "기획",
+        "minutes": "10-16",
+        "priority": 5,
+        "status": "후보",
+        "panel": [
+          "출장맨",
+          "지지",
+          "클라크"
+        ],
+        "panelReason": "세 사람에게 같은 시작점을 주되 서로의 선택을 보여주기 전에 각각 촬영한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=eiZHbN_ROiE",
+          "https://www.youtube.com/watch?v=luErTFt5bhE"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=eiZHbN_ROiE",
+          "views": 37688,
+          "comments": 42
         }
       },
       {
@@ -275,7 +547,27 @@
           "howToAction": "같은 게임의 짧은 구간을 버튼감·스틱·피로도 기준으로 평가하고 가격과 이름은 점수 제출 뒤 공개한다.",
           "repurposeAs": [
             "가장 비싼 패드의 의외의 점수"
-          ]
+          ],
+          "differentiator": "브랜드와 가격을 가린 상태로 같은 구간을 평가한다."
+        },
+        "id": "blind-controller-test",
+        "slot": "기획",
+        "minutes": "10-15",
+        "priority": 6,
+        "status": "후보",
+        "panel": [
+          "위즐로",
+          "출장맨",
+          "유정군"
+        ],
+        "panelReason": "위즐로가 기기 이름을 가리고 진행하며, 출장맨과 유정군이 같은 구간에서 조작감을 채점한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=A4o9I7F73t8"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=A4o9I7F73t8",
+          "views": 11830,
+          "comments": 53
         }
       },
       {
@@ -290,6 +582,26 @@
           "repurposeAs": [
             "오늘에서야 실행한 게임의 첫 10초"
           ]
+        },
+        "id": "backlog-game-trial",
+        "slot": "기획",
+        "minutes": "12-18",
+        "priority": 7,
+        "status": "후보",
+        "panel": [
+          "루모",
+          "지지",
+          "클라크"
+        ],
+        "panelReason": "세 사람이 묵혀둔 게임 하나씩을 가져오고 다른 사람의 선택을 대신 변호한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=0vDoLWz0noE",
+          "https://www.youtube.com/watch?v=2VUHtK4HEx4"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=0vDoLWz0noE",
+          "views": 77351,
+          "comments": 34
         }
       },
       {
@@ -303,8 +615,20 @@
           "howToAction": "합법적으로 구매한 환경에서 시작·진행·저장 세 항목만 확인하고 플랫폼과 버전을 화면에 표시한다.",
           "repurposeAs": [
             "실행 직후 막히는 순간 또는 저장에 성공하는 순간"
-          ]
-        }
+          ],
+          "differentiator": "오프라인 지원 여부를 시작·진행·저장이라는 실사용 조건으로 검증한다."
+        },
+        "id": "offline-game-test",
+        "slot": "기획",
+        "minutes": "10-14",
+        "priority": 8,
+        "status": "후보",
+        "panel": [
+          "이솝",
+          "유정군"
+        ],
+        "panelReason": "이솝이 사전 문서와 조건을 정리하고, 유정군이 같은 순서로 실행·저장·재시작을 확인한다.",
+        "evidenceUrls": []
       },
       {
         "category": "feature",
@@ -318,6 +642,24 @@
           "repurposeAs": [
             "첫 실패와 첫 간파를 한 컷으로 연결"
           ]
+        },
+        "id": "retro-first-boss",
+        "slot": "기획",
+        "minutes": "10-16",
+        "priority": 9,
+        "status": "후보",
+        "panel": [
+          "손야희",
+          "이솝"
+        ],
+        "panelReason": "원작 경험 여부를 촬영 전 확인해 초심자와 경험자 역할을 나눈 뒤, 공략을 공유하기 전에 각자 관찰을 기록한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=fEQjKmMCl8I"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
+          "views": 305501,
+          "comments": 443
         }
       },
       {
@@ -332,7 +674,18 @@
           "repurposeAs": [
             "게임 세 편의 종료 타이머 비교"
           ]
-        }
+        },
+        "id": "stop-game-before-last-train",
+        "slot": "기획",
+        "minutes": "10-15",
+        "priority": 10,
+        "status": "후보",
+        "panel": [
+          "위즐로",
+          "유정군"
+        ],
+        "panelReason": "위즐로가 종료 조건을 계산하고, 유정군과 같은 20분 구간을 각자 끝낸 뒤 다시 시작해 본다.",
+        "evidenceUrls": []
       },
       {
         "category": "other",
@@ -346,6 +699,24 @@
           "repurposeAs": [
             "다음 방송 오프닝에 투표 결과 인용"
           ]
+        },
+        "id": "remaster-community-poll",
+        "slot": "커뮤니티",
+        "minutes": "5-8",
+        "priority": 1,
+        "status": "후보",
+        "panel": [
+          "노피디",
+          "루모"
+        ],
+        "panelReason": "노피디가 투표 질문을 고르고, 루모가 방송에서 읽을 이유와 사례를 골라 온다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=fEQjKmMCl8I"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
+          "views": 305501,
+          "comments": 443
         }
       },
       {
@@ -360,7 +731,18 @@
           "repurposeAs": [
             "카페 글로 시청자 OST 한 곡 추천 받기"
           ]
-        }
+        },
+        "id": "soundtrack-short",
+        "slot": "쇼츠",
+        "minutes": "1",
+        "priority": 2,
+        "status": "후보",
+        "panel": [
+          "이솝",
+          "지지"
+        ],
+        "panelReason": "두 사람이 한 작품씩 가져와 음악을 듣게 되는 이유를 한 문장으로 말한다.",
+        "evidenceUrls": []
       },
       {
         "category": "other",
@@ -373,6 +755,85 @@
           "howToAction": "운영 경험과 공개 가능 여부를 확인한 뒤, 가격 전망 대신 실제 손님과 물건 이야기를 받는다.",
           "repurposeAs": [
             "본편 말미에 물건 하나 설명하는 45초 클립"
+          ]
+        },
+        "id": "retro-store-guest",
+        "slot": "섭외",
+        "minutes": "8-12",
+        "priority": 3,
+        "status": "후보",
+        "panel": [
+          "출장맨",
+          "손야희"
+        ],
+        "panelReason": "출장맨이 게스트를 소개하고, 손야희가 손님과 게임 하나에 얽힌 사례를 후속 질문으로 받는다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=xFXo6HkTXWc"
+        ],
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=xFXo6HkTXWc",
+          "views": 101317,
+          "comments": 134
+        }
+      },
+      {
+        "category": "live",
+        "id": "live-pick-one-december-game",
+        "title": "12월 장바구니 생방송 — 마지막 한 자리",
+        "concept": "출연자와 채팅이 기대작 후보를 한 개씩 탈락시키고, 시간이 부족한 게이머에게 남길 한 편을 고른다.",
+        "sourceUrl": "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
+        "slot": "라이브",
+        "minutes": "45-60",
+        "priority": 1,
+        "status": "후보",
+        "panel": [
+          "노피디",
+          "손야희",
+          "루모"
+        ],
+        "panelReason": "노피디가 후보 발표와 시간을 관리하고, 손야희와 루모가 각각 다른 기준의 추천작을 변호한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
+          "https://www.youtube.com/watch?v=TedvCV1soy8"
+        ],
+        "brief": {
+          "whyNow": "이번 회차에 확인한 12월 신작 정리 영상 두 편을 출발점으로 삼는다.",
+          "differentiator": "발매 목록을 읽는 대신 채팅이 결승 후보와 승자를 직접 정한다.",
+          "suggestedHook": "12월 장바구니에 한 칸 남았습니다. 마지막 한 자리는 누구 겁니까?",
+          "howToAction": "처음 10분에 후보를 받는다. 패널 두 사람이 각자 두 편을 변호하고 채팅 투표로 두 편, 최종 한 편을 남긴다.",
+          "repurposeAs": [
+            "결승 투표 직전 두 사람의 15초 변론"
+          ]
+        }
+      },
+      {
+        "category": "live",
+        "id": "live-retro-saves",
+        "title": "레트로 한 판, 실패할 때 채팅이 다음 선택",
+        "concept": "턴제나 퍼즐 고전 한 구간을 플레이하며 실패할 때마다 채팅에서 선택할 전략을 받는다.",
+        "sourceUrl": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
+        "slot": "라이브",
+        "minutes": "50-70",
+        "priority": 2,
+        "status": "후보",
+        "panel": [
+          "출장맨",
+          "유정군",
+          "이솝",
+          "지지"
+        ],
+        "panelReason": "출장맨은 진행, 유정군은 실제 조작, 이솝은 선택지 설명, 지지는 채팅 전략 집계를 맡는다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=fEQjKmMCl8I",
+          "https://www.youtube.com/watch?v=xFXo6HkTXWc"
+        ],
+        "brief": {
+          "whyNow": "파랜드 택틱스와 레트로 매장 영상에서 예전 게임을 다시 떠올리는 시청자 반응이 관찰됐다.",
+          "differentiator": "회고 토크를 실제 플레이와 채팅의 결정으로 바꾼다.",
+          "suggestedHook": "전멸하면 다음 전략은 채팅이 정합니다. 한 판 안에 깰 수 있을까요?",
+          "howToAction": "방송 가능한 게임에서 목표 구간을 먼저 확인한다. 각 실패마다 세 선택지를 보여주고 가장 많은 표를 받은 쪽을 실행한다.",
+          "repurposeAs": [
+            "채팅 전략으로 판세가 바뀐 순간"
           ]
         }
       }
@@ -390,7 +851,10 @@
         "likes": 298,
         "replies": 433
       },
-      "why": "댓글 433개. 영상 속 시청자 감소율은 사실 근거로 사용하지 않았다."
+      "why": "댓글 433개. 영상 속 시청자 감소율은 사실 근거로 사용하지 않았다.",
+      "usedBy": [
+        "gta6-playtime-followup"
+      ]
     },
     {
       "title": "GTA6 30프레임 뚫렸다, 락스타가 못 한 걸 해버린 모더",
@@ -402,7 +866,8 @@
         "views": 7790,
         "likes": 117
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA6 대체 왜 이러나? 이번엔 페미니스트 논란",
@@ -415,7 +880,8 @@
         "likes": 588,
         "replies": 1000
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "다양성은 돈이 안된다. 결국 논문으로 증명 되었다.",
@@ -428,7 +894,8 @@
         "likes": 566,
         "replies": 338
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "재앙 링크를 쓰러트린 다르니아 [시간의 오카리나 #3]",
@@ -441,7 +908,8 @@
         "likes": 141,
         "replies": 23
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "12월 신작 게임 총정리🎮 올해 마지막 기대작은?! [플스,PC,스위치,엑스박스]",
@@ -454,7 +922,11 @@
         "likes": 182,
         "replies": 31
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "december-one-game",
+        "live-pick-one-december-game"
+      ]
     },
     {
       "title": "플스 20주년 특가 할인!!!🎉+초대형 블프 세일 마지막 게임 추천 BEST",
@@ -467,7 +939,8 @@
         "likes": 442,
         "replies": 32
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "역대급!!! 블랙프라이데이 떴다🎉 2026 스팀 블프 세일 총정리! 초대박 할인 게임 추천 20개 (+무료게임 2개)",
@@ -480,7 +953,11 @@
         "likes": 264,
         "replies": 34
       },
-      "why": "연말 스팀 콘텐츠의 관심도를 참고할 수 있는 영상. 스팀 어워드 반응과는 별개다."
+      "why": "연말 스팀 콘텐츠의 관심도를 참고할 수 있는 영상. 스팀 어워드 반응과는 별개다.",
+      "usedBy": [
+        "steam-decade-reinstall",
+        "backlog-game-trial"
+      ]
     },
     {
       "title": "이번달은 좀...🎮 플스 12월 월간 게임 총정리 [PS Plus 12월 무료 게임]",
@@ -493,7 +970,8 @@
         "likes": 259,
         "replies": 86
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "미친 갓성비ㄷㄷ 플스 블랙프라이데이 세일🔥 17,000원 미만 꿀할인 게임 추천",
@@ -506,7 +984,8 @@
         "likes": 422,
         "replies": 28
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "이게 벌써 첫 할인?!! 플스 블프 세일 2차 라인업🎉 역대 최저가 갓띵작 게임 추천",
@@ -519,7 +998,8 @@
         "likes": 522,
         "replies": 47
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "콜옵 '전쟁 오락화' 공중파 뉴스 섭외 \"북한은 주적 맞는데요?\"",
@@ -532,7 +1012,8 @@
         "likes": 7017,
         "replies": 1700
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "신작 몬스터헌터 아웃랜더스, 몬헌은 어디까지 시도하는가",
@@ -545,7 +1026,10 @@
         "likes": 817,
         "replies": 220
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "monster-hunter-identity"
+      ]
     },
     {
       "title": "자동사냥#14 | 자동사냥 뉴페이스 등장 (feat. 김주용, 이종범, 이낙준, 장홍제, 고왕철)",
@@ -558,7 +1042,8 @@
         "likes": 1819,
         "replies": 365
       },
-      "why": "패널 조합과 섭외를 언급한 댓글이 상위권이었다. 비슷한 진행 형식의 참고 사례."
+      "why": "패널 조합과 섭외를 언급한 댓글이 상위권이었다. 비슷한 진행 형식의 참고 사례.",
+      "usedBy": []
     },
     {
       "title": "GTA 6 출시 1주일, 업계 반토막 속출… 스팀만 무풍지대 외 | 게임 헤드라인",
@@ -571,7 +1056,10 @@
         "likes": 615,
         "replies": 262
       },
-      "why": "조회·댓글은 이 영상의 반응이다. 제목에 등장한 업계 수치는 별도 검증 범위다."
+      "why": "조회·댓글은 이 영상의 반응이다. 제목에 등장한 업계 수치는 별도 검증 범위다.",
+      "usedBy": [
+        "gta6-playtime-followup"
+      ]
     },
     {
       "title": "왜 붉은사막은 욕먹고, GTA 6는 찬양받나… 같은 오픈월드, 다른 잣대 외 | 게임 헤드라인",
@@ -584,7 +1072,8 @@
         "likes": 723,
         "replies": 650
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA 6 PC판 전쟁… MS 깃허브 대참사와 위쳐 4의 선언 외 | 게임 헤드라인",
@@ -597,7 +1086,8 @@
         "likes": 421,
         "replies": 202
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA 6 PC 포팅 속도 미쳤다… 그런데 그래픽카드가 없다 외 | 게임 헤드라인",
@@ -610,7 +1100,8 @@
         "likes": 575,
         "replies": 430
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA 6급으로 진화한다는 위쳐 4… CDPR 또 입방정 논쟁 외 | 게임 헤드라인",
@@ -623,7 +1114,8 @@
         "likes": 493,
         "replies": 303
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "뚫렸다… GTA 6 PC 부팅 성공에 딱 맞춰 복귀한 그래픽카드의 왕 외 | 게임 헤드라인",
@@ -636,7 +1128,8 @@
         "likes": 551,
         "replies": 185
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA6에서 살이 찌면 어디가 어떻게 달라질까?",
@@ -649,7 +1142,10 @@
         "likes": 196,
         "replies": 42
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "gta6-same-location"
+      ]
     },
     {
       "title": "GTA6, 저는 PC 버전을 기다릴 필요가 없습니다 | PS5 DLSS 5 플레이 후기 (4K HDR)",
@@ -662,7 +1158,10 @@
         "likes": 555,
         "replies": 281
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "gta6-same-location"
+      ]
     },
     {
       "title": "12월 신작 게임 총정리 | PC(스팀) / 모바일, PS4/5, XBO/X|S, NS",
@@ -675,7 +1174,11 @@
         "likes": 228,
         "replies": 17
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "december-one-game",
+        "live-pick-one-december-game"
+      ]
     },
     {
       "title": "초갓겜이라 난리길래 해본 판타지RPG겜 솔직후기..(한글패치 있음)",
@@ -688,7 +1191,8 @@
         "likes": 512,
         "replies": 114
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "앞으로 남은 모든 초기대작 게임들만 모아봄 TOP.26",
@@ -701,7 +1205,8 @@
         "likes": 845,
         "replies": 85
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "만족이 안되는 여자친구..GTA6",
@@ -714,7 +1219,8 @@
         "likes": 573,
         "replies": 227
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "닉시 하이페리온 3 기본형과 울트라 컨트롤러 리뷰 l 닌텐도 스위치 2 조이콘 패드 호환으로 괜찮을까",
@@ -727,7 +1233,11 @@
         "likes": 65,
         "replies": 53
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "controller-switch-moment",
+        "blind-controller-test"
+      ]
     },
     {
       "title": "레트로 게임의 성지에 3년 만에 다시 가봤습니다 | 쎄오가 간다",
@@ -740,7 +1250,13 @@
         "likes": 976,
         "replies": 134
       },
-      "why": "좋아요 976개. 매장 운영자의 설명과 이전 방문을 기억하는 반응이 있었다."
+      "why": "좋아요 976개. 매장 운영자의 설명과 이전 방문을 기억하는 반응이 있었다.",
+      "usedBy": [
+        "retro-store-choices",
+        "retro-shop-budget",
+        "retro-store-guest",
+        "live-retro-saves"
+      ]
     },
     {
       "title": "70만 원대 OLED 모니터로 바꾸면 게임이 얼마나 달라질까?",
@@ -753,7 +1269,8 @@
         "likes": 111,
         "replies": 44
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "미소녀물과 메카물의 괴상한 만남? 사쿠라 대전이 전설이 된 결정적 이유",
@@ -766,7 +1283,10 @@
         "likes": 668,
         "replies": 130
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "sakura-wars-genre-mix"
+      ]
     },
     {
       "title": "2부) GTA 6 하다가 진짜 놀랐습니다ㅋㅋ 직접 만난 이스터에그와 숨겨진 이벤트 19가지!",
@@ -779,7 +1299,8 @@
         "likes": 53,
         "replies": 3
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "앞으로 어떤 한국 게임이 나올까? 지금 주목할 K-게임 기대작 TOP 10!",
@@ -792,7 +1313,10 @@
         "likes": 275,
         "replies": 67
       },
-      "why": "같은 채널의 파랜드 택틱스 영상과 더불어 국내 시청자가 반응한 신작 기획."
+      "why": "같은 채널의 파랜드 택틱스 영상과 더불어 국내 시청자가 반응한 신작 기획.",
+      "usedBy": [
+        "korean-indie-90-minutes"
+      ]
     },
     {
       "title": "30주년, 파랜드 택틱스가 돌아온다? 우리가 좋아했던 그 게임, 일본에선 왜 ‘파랜드 사가’였을까?",
@@ -805,7 +1329,13 @@
         "likes": 819,
         "replies": 443
       },
-      "why": "기념 프로젝트 발표 이후 재발매·리마스터 기대가 상위 댓글에 보인다. 프로젝트 형태는 공식 발표에서 공개되지 않았다."
+      "why": "기념 프로젝트 발표 이후 재발매·리마스터 기대가 상위 댓글에 보인다. 프로젝트 형태는 공식 발표에서 공개되지 않았다.",
+      "usedBy": [
+        "farland-remake",
+        "retro-first-boss",
+        "remaster-community-poll",
+        "live-retro-saves"
+      ]
     },
     {
       "title": "GTA 6의 고티를 막을 게임이 있을까? 2026 TGA 올해의 게임 후보 6편 분석! (feat. 붉은 사막은 ㅇㄷ?)",
@@ -818,7 +1348,8 @@
         "likes": 43,
         "replies": 93
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA 6, 평론가 99점인데 유저 평점은 왜 이렇게 박할까?",
@@ -831,7 +1362,8 @@
         "likes": 263,
         "replies": 257
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "아무도 안해서 나만 하는 핵꿀잼 2D-소울라이크┃숨은명작 발굴",
@@ -844,7 +1376,8 @@
         "likes": 154,
         "replies": 15
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "겜잘알 대한민국 아저씨들이 해냈다.┃숨은명작 발굴",
@@ -857,7 +1390,10 @@
         "likes": 560,
         "replies": 74
       },
-      "why": "채널의 비교 기간 영상 조회 중앙값보다 높은 반응을 보였다."
+      "why": "채널의 비교 기간 영상 조회 중앙값보다 높은 반응을 보였다.",
+      "usedBy": [
+        "korean-indie-90-minutes"
+      ]
     },
     {
       "title": "블랙프라이데이 가격이 박살난 '영화같은 게임들'┃무료배포, 스팀할인 추천 모음",
@@ -870,7 +1406,10 @@
         "likes": 434,
         "replies": 35
       },
-      "why": null
+      "why": null,
+      "usedBy": [
+        "backlog-game-trial"
+      ]
     },
     {
       "title": "무료전환까지!? \"할 거 없을 때 딱이다.\"┃12월 스팀신작 모음",
@@ -883,7 +1422,8 @@
         "likes": 545,
         "replies": 44
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "이번 블프 세일, 이 게임만 사도 됩니다.┃스팀할인 추천 모음",
@@ -896,7 +1436,8 @@
         "likes": 670,
         "replies": 45
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "GTA6를 더욱 편하게 할 수 있는 15가지의 꿀팁들",
@@ -907,7 +1448,8 @@
       "engagement": {
         "likes": 0
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "좀비와 항공모함 함대가 전쟁을 하는 미친 인디 게임 ㅋㅋ [Ebbtide]",
@@ -920,7 +1462,8 @@
         "likes": 213,
         "replies": 61
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "본격적인 범죄의 시작 I GTA6 챕터 2 몰아보기",
@@ -932,7 +1475,8 @@
         "views": 276,
         "likes": 7
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "한때 대표 게임 개발사였던 너티독은 어쩌다 몰락하게 되었을까?",
@@ -945,7 +1489,10 @@
         "likes": 321,
         "replies": 242
       },
-      "why": "스튜디오와 제작진의 정체성을 둘러싼 댓글 반응이 있었다. EA 바이오웨어 공지와는 별개 사례다."
+      "why": "스튜디오와 제작진의 정체성을 둘러싼 댓글 반응이 있었다. EA 바이오웨어 공지와는 별개 사례다.",
+      "usedBy": [
+        "bioware-rpg-legacy"
+      ]
     },
     {
       "title": "2026년 마지막을 장식할 게임 작품들 라인업도 미쳤습니다 ㄷㄷ",
@@ -957,7 +1504,8 @@
         "views": 768,
         "likes": 8
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "모두가 기다려온 범죄 커플 이야기의 시작 I GTA6 챕터 1 몰아보기",
@@ -969,7 +1517,8 @@
         "views": 162,
         "likes": 5
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     },
     {
       "title": "300평 규모에 레트로게임이 한가득? 시간 순삭되는 마법의 장소 ㄷㄷ",
@@ -982,7 +1531,11 @@
         "likes": 468,
         "replies": 75
       },
-      "why": "고전 게임을 직접 구경하거나 구매한 시청자의 경험담이 따라붙었다."
+      "why": "고전 게임을 직접 구경하거나 구매한 시청자의 경험담이 따라붙었다.",
+      "usedBy": [
+        "retro-store-choices",
+        "retro-shop-budget"
+      ]
     },
     {
       "title": "넥슨이 자신있게 들고 온 게임, '아주르 프로밀리아' [게좋팟 1화]",
@@ -995,7 +1548,8 @@
         "likes": 326,
         "replies": 76
       },
-      "why": "국내 게임 팟캐스트의 최근 사례다. 메인 채널의 짧은 뉴스 영상과 조회 성과를 단순 비교하기 어렵다."
+      "why": "국내 게임 팟캐스트의 최근 사례다. 메인 채널의 짧은 뉴스 영상과 조회 성과를 단순 비교하기 어렵다.",
+      "usedBy": []
     },
     {
       "title": "솔직히 별로일 줄 알았는데 나름 재밌는데? [브링거 프리뷰]",
@@ -1008,7 +1562,9 @@
         "likes": 153,
         "replies": 33
       },
-      "why": null
+      "why": null,
+      "usedBy": []
     }
-  ]
+  ],
+  "schemaVersion": 2
 }

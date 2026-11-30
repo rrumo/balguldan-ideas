@@ -40,7 +40,7 @@
 
     /* 탭: 게임 메뉴 버튼 (모바일에선 하단 탭바) */
     .tabs{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:2px solid var(--ink)}
-    .tabs .wrap{display:flex;gap:10px;padding-block:14px}
+    .tabs .wrap{display:flex;flex-wrap:wrap;gap:10px;padding-block:14px}
     nav a{display:flex;gap:10px;align-items:center;background:var(--panel);color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:8px 13px;text-decoration:none;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
     nav a:hover{background:#fff7e3}
     nav a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
@@ -72,6 +72,19 @@
     .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
     .links a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--panel);font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:2px 2px 0 var(--ink)}
     .links a:hover{background:#eef0ff}
+    .idea-meta,.idea-panel{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+    .idea-meta{margin:3px 0 1px}
+    .idea-badge,.idea-status{display:inline-flex;align-items:center;font-size:.82rem;line-height:1.3;font-weight:750;padding:3px 7px;border:1px solid var(--line);border-radius:3px;background:#eef0ff;color:var(--deep)}
+    .idea-status{background:#fff7e3;color:var(--ink)}
+    .idea-status[data-status="채택"],.idea-status[data-status="방송완료"]{background:#e4f3ea;color:#15542e}
+    .idea-status[data-status="보류"]{background:#eceef3;color:var(--muted)}
+    .idea-panel{list-style:none;padding:0;margin-top:4px;font-size:.86rem}
+    .panel-member{display:inline-flex;align-items:center;gap:5px;font-weight:700}
+    .panel-member img{display:block;width:29px;height:29px;border:1px solid var(--ink);border-radius:4px;background:var(--panel);object-fit:cover}
+    .archive-list{padding:0;list-style:none}
+    .archive-list li{padding:12px 16px;border-top:1px solid var(--line)}
+    .archive-list li:first-child{border-top:0}
+    details[id],.resource[id]{scroll-margin-top:88px}
 
     /* 근거 영상 */
     .filters{display:flex;flex-wrap:wrap;gap:12px 20px;margin:0 0 14px}
@@ -86,6 +99,9 @@
     .metrics{display:inline-block;font:400 12px/1.2 var(--pixel);background:#eef0ff;color:var(--deep);padding:5px 7px;border-radius:2px;font-variant-numeric:tabular-nums}
     .resource p:last-child{font-size:.94rem;margin-top:8px}
 
+    @media(min-width:661px) and (max-width:820px){
+      main>section,details[id],.resource[id]{scroll-margin-top:128px}
+    }
     @media(max-width:660px){
       .wrap{padding-inline:16px}
       .hero{padding-block:28px 24px}
@@ -101,12 +117,13 @@
       /* 엄지로 누르기 쉬운 하단 탭바 */
       body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
       .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;border-bottom:0;border-top:2px solid var(--ink);padding-bottom:env(safe-area-inset-bottom)}
-      .tabs .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px}
-      nav a{flex-direction:column;justify-content:center;gap:4px;min-height:60px;padding:6px 2px;font-size:12px;line-height:1.2;text-align:center;box-shadow:2px 2px 0 var(--ink)}
+      .tabs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:5px;padding:8px}
+      nav a{flex-direction:column;justify-content:center;gap:4px;min-height:60px;padding:6px 2px;font-size:clamp(9px,3vw,12px);line-height:1.2;text-align:center;box-shadow:2px 2px 0 var(--ink)}
       nav span{order:-1;font-size:11px}
 
       main{padding-block:28px 32px}
       main>section{scroll-margin-top:16px}
+      details[id],.resource[id]{scroll-margin-top:16px}
       .intro{margin-bottom:18px;font-size:.94rem}
       .grid{box-shadow:4px 4px 0 var(--deep)}
       summary,.resource{padding:18px 16px}
@@ -152,24 +169,14 @@
   <nav class="tabs" aria-label="게시판 메뉴"><div class="wrap">__NAV__</div></nav>
   <main class="wrap">__SECTIONS__</main>
   <script>
-    const menu = [...document.querySelectorAll('nav a')];
+    const menu = [...document.querySelectorAll('.tabs a[href^="#"]')];
     const sections = [...document.querySelectorAll('main > section')];
-    function showSection() {
-      const requested = location.hash.slice(1);
-      const active = sections.some(section => section.id === requested) ? requested : 'weekly';
-      sections.forEach(section => { section.hidden = section.id !== active; });
-      menu.forEach(link => {
-        if (link.hash === '#' + active) link.setAttribute('aria-current', 'page');
-        else link.removeAttribute('aria-current');
-      });
-    }
-    window.addEventListener('hashchange', showSection);
-    showSection();
     const list = document.querySelector('.resources');
-    const resources = [...list.children];
+    const resources = list ? [...list.children] : [];
     const creator = document.getElementById('creator');
     const sort = document.getElementById('sort');
     function filterResources() {
+      if (!list || !creator || !sort) return;
       let visible = 0;
       resources.sort((a, b) => sort.value === 'recent'
         ? b.dataset.time.localeCompare(a.dataset.time) : Number(b.dataset.views) - Number(a.dataset.views));
@@ -180,8 +187,95 @@
       });
       document.getElementById('resource-count').textContent = visible + '개 영상';
     }
-    [creator, sort].forEach(select => select.addEventListener('change', filterResources));
+    [creator, sort].filter(Boolean).forEach(select => select.addEventListener('change', filterResources));
     filterResources();
+
+    const ideaFilters = new Map();
+    sections.forEach(section => {
+      const grid = section.querySelector('.grid');
+      const cards = grid ? [...grid.querySelectorAll(':scope > details[data-priority]')] : [];
+      if (!cards.length) return;
+
+      const slots = [...new Set(cards.map(card => card.dataset.slot).filter(Boolean))];
+      if (!slots.length && cards.length <= 3) return;
+
+      const filters = document.createElement('div');
+      filters.className = 'filters';
+      function addSelect(label, options) {
+        const wrapper = document.createElement('label');
+        wrapper.append(label);
+        const select = document.createElement('select');
+        options.forEach(([value, text]) => select.add(new Option(text, value)));
+        select.addEventListener('change', update);
+        wrapper.append(select);
+        filters.append(wrapper);
+        return select;
+      }
+      const slot = slots.length ? addSelect('코너', [['', '전체 코너'], ...slots.map(name => [name, name])]) : null;
+      const limit = cards.length > 3 ? addSelect('추천 순위', [['', '전체 보기'], ['3', '상위 3개만']]) : null;
+      const count = document.createElement('p');
+      count.className = 'muted controls-note';
+      count.setAttribute('aria-live', 'polite');
+      grid.before(filters, count);
+      function update() {
+        const matches = cards.filter(card => !slot?.value || card.dataset.slot === slot.value);
+        matches.sort((a, b) => Number(a.dataset.priority) - Number(b.dataset.priority));
+        const visible = new Set(limit?.value ? matches.slice(0, Number(limit.value)) : matches);
+        cards.forEach(card => { card.hidden = !visible.has(card); });
+        count.textContent = visible.size + '개 소재';
+      }
+      ideaFilters.set(section.id, () => {
+        if (slot) slot.value = '';
+        if (limit) limit.value = '';
+        update();
+      });
+      update();
+    });
+
+    function showSection() {
+      const target = document.getElementById(location.hash.slice(1));
+      const section = target?.closest('main > section') || document.getElementById('weekly') || sections[0];
+      if (!section) return;
+      sections.forEach(item => { item.hidden = item !== section; });
+      menu.forEach(link => {
+        if (link.hash === '#' + section.id) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+      if (!target || !section.contains(target)) return;
+      if (target === section) {
+        requestAnimationFrame(() => section.scrollIntoView({block: 'start'}));
+        return;
+      }
+      if (target.hidden) {
+        if (target.classList.contains('resource') && creator) {
+          creator.value = '';
+          filterResources();
+        } else {
+          ideaFilters.get(section.id)?.();
+        }
+      }
+      if (target instanceof HTMLDetailsElement) target.open = true;
+      target.tabIndex = -1;
+      target.focus({preventScroll: true});
+      requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
+    }
+    window.addEventListener('hashchange', showSection);
+    showSection();
+
+    // shortcut: cross-browser edits need the published ledger, add a write service if member editing moves off GitHub.
+    if (location.protocol === 'https:' || location.protocol === 'http:') {
+      fetch('status.json', {cache: 'no-cache'}).then(response => response.ok ? response.json() : null).then(statuses => {
+        if (!statuses || typeof statuses !== 'object') return;
+        const accepted = new Set(['후보', '채택', '방송완료', '보류']);
+        document.querySelectorAll('details[data-idea-id]').forEach(card => {
+          const value = statuses[card.dataset.ideaId];
+          const badge = card.querySelector('.idea-status');
+          if (!badge || !accepted.has(value)) return;
+          badge.textContent = value;
+          badge.dataset.status = value;
+        });
+      }).catch(() => {});
+    }
   </script>
 </body>
 </html>
