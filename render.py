@@ -15,9 +15,10 @@ CATEGORIES = (
     ("other", "기타", "쇼츠·릴스, 커뮤니티 투표, 게스트 후보 등."),
 )
 REQUIRED = {"weekly": 10, "feature": 10}
+SHORT_TABS = {"weekly": "주간 소재", "feature": "기획영상", "evidence": "근거 영상", "archive": "지난 회차"}
 CAST = {
     "노피디": "nopd", "루모": "rumo", "손야희": "sonyahee", "위즐로": "wizzlo",
-    "유정군": "yujeonggun", "정혁진": "jeonghyeokjin", "출장맨": "chuljangman",
+    "유정군": "yujeonggun", "정혁진": "jeonghyeokjin", "이솝": "isop",
 }
 STATUSES = {"후보", "채택", "방송완료", "보류"}
 SLOTS = {"메인", "오프닝", "참여 코너", "토크", "기획", "라이브", "쇼츠", "커뮤니티", "섭외"}
@@ -25,6 +26,13 @@ ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 def e(value):
     return escape(str(value), quote=True)
+
+def tab_link(key, label, count):
+    short = SHORT_TABS.get(key, label)
+    return (
+        f'<a href="#{key}"><span class="tab-wide">{e(label)}</span>'
+        f'<span class="tab-short">{e(short)}</span><span class="tab-count">{count}</span></a>'
+    )
 
 def source_link(url, label="근거 보기"):
     parsed = urlsplit(url)
@@ -89,14 +97,18 @@ def idea_card(idea, statuses):
         details += f"<dt>숫자 근거</dt><dd>{e(fields_text)}</dd>"
     links.append(f'<a href="#idea-{e(key)}">이 소재 링크</a>')
     badges = [f"추천 {priority}위" if priority else "", slot, f"{minutes}분" if minutes else ""]
+    stats = []
     if evidence:
-        badges.append(f"근거 영상 {len(evidence)}개")
+        stats.append(f"근거 영상 {len(evidence)}개")
     if signal.get("multipleOfMedian") is not None:
-        badges.append(f'채널 중앙값의 {signal["multipleOfMedian"]:g}배')
+        stats.append(f'채널 중앙값의 {signal["multipleOfMedian"]:g}배')
     for metric, label in (("views", "조회"), ("comments", "댓글")):
         if signal.get(metric) is not None:
-            badges.append(f'{label} {signal[metric]:,}')
+            stats.append(f'{label} {signal[metric]:,}')
     badges_html = "".join(f'<span class="idea-badge">{e(badge)}</span>' for badge in badges if badge)
+    badges_html += "".join(f'<span class="idea-badge idea-stat">{e(stat)}</span>' for stat in stats)
+    if stats:
+        details += f'<dt class="brief-signal">근거 지표</dt><dd class="brief-signal">{e(" · ".join(stats))}</dd>'
     badges_html += f'<span class="idea-badge idea-status">{e(status)}</span>'
     host = idea.get("host")
     members = idea.get("panel", [])
@@ -193,13 +205,13 @@ def render(feed, template, archive_dates=(), statuses=None, archived=False):
     for category, name, intro in CATEGORIES:
         if not counts[category]:
             continue
-        nav.append(f'<a href="#{category}">{name}<span>{counts[category]}</span></a>')
+        nav.append(tab_link(category, name, counts[category]))
         group = sorted((idea for idea in ideas if idea["category"] == category), key=lambda idea: idea.get("priority", 0))
         if strict and [idea["priority"] for idea in group] != list(range(1, len(group) + 1)):
             raise ValueError(f"추천 순위는 분류마다 1부터 매겨야 합니다: {category}")
         cards = "".join(idea_card(idea, statuses) for idea in group)
         sections.append(f'<section id="{category}"><h2>{name}</h2><p class="intro">{intro}</p><div class="grid">{cards}</div></section>')
-    nav.append(f'<a href="#evidence">근거 영상<span>{len(posts)}</span></a>')
+    nav.append(tab_link("evidence", "근거 영상", len(posts)))
     creators = sorted({post["displayName"] for post in posts})
     options = "".join(f'<option>{e(name)}</option>' for name in creators)
     filters = (
@@ -214,7 +226,7 @@ def render(feed, template, archive_dates=(), statuses=None, archived=False):
         f'<p id="resource-count" class="muted controls-note" aria-live="polite">{len(posts)}개 영상</p>'
         f'<div class="grid resources">{resources}</div></section>'
     )
-    nav.append('<a href="#archive">회차 보관<span>' + str(len(archive_dates)) + "</span></a>")
+    nav.append(tab_link("archive", "회차 보관", len(archive_dates)))
     archives = "".join(
         f'<li><a href="{e(day)}.html">{e(day)} 회차</a></li>' for day in reversed(archive_dates)
     )
