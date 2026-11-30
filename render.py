@@ -17,8 +17,7 @@ CATEGORIES = (
 REQUIRED = {"weekly": 10, "feature": 10}
 CAST = {
     "노피디": "nopd", "루모": "rumo", "손야희": "sonyahee", "위즐로": "wizzlo",
-    "유정군": "yujeonggun", "이솝": "isop", "정혁진": "jeonghyeokjin",
-    "지지": "jiji", "출장맨": "chuljangman", "클라크": "clark",
+    "유정군": "yujeonggun", "정혁진": "jeonghyeokjin", "출장맨": "chuljangman",
 }
 STATUSES = {"후보", "채택", "방송완료", "보류"}
 SLOTS = {"메인", "오프닝", "참여 코너", "토크", "기획", "라이브", "쇼츠", "커뮤니티", "섭외"}
@@ -48,6 +47,14 @@ def audience_summary(audience):
         for comment in (audience.get("comments") or []) if comment.get("text")
     )
     return summary + (f"<ul>{comments}</ul>" if comments else "")
+
+def cast_member(name, host):
+    css = "panel-member is-host" if name == host else "panel-member"
+    role = "진행" if name == host else "패널"
+    return (
+        f'<span class="{css}"><img src="img/{CAST[name]}.png" alt="" width="28" height="28" loading="lazy">'
+        f'{e(name)} <span class="panel-role">{role}</span></span>'
+    )
 
 def idea_card(idea, statuses):
     brief = idea["brief"]
@@ -91,10 +98,10 @@ def idea_card(idea, statuses):
             badges.append(f'{label} {signal[metric]:,}')
     badges_html = "".join(f'<span class="idea-badge">{e(badge)}</span>' for badge in badges if badge)
     badges_html += f'<span class="idea-badge idea-status">{e(status)}</span>'
-    panel = "".join(
-        f'<span class="panel-member"><img src="img/{CAST[name]}.png" alt="" width="28" height="28" loading="lazy">{e(name)}</span>'
-        for name in idea.get("panel", [])
-    )
+    host = idea.get("host")
+    members = idea.get("panel", [])
+    order = [host, *(name for name in members if name != host)] if host else members
+    panel = "".join(cast_member(name, host) for name in order)
     panel_html = f'<span class="idea-panel"><span>추천 출연</span>{panel}</span>' if panel else ""
     return (
         f'<details id="idea-{e(key)}" data-idea-id="{e(key)}" data-slot="{e(slot)}" data-priority="{e(priority)}">'
@@ -126,6 +133,8 @@ def validate_idea(idea, urls):
     maximum = 5 if category == "live" else 4 if category == "weekly" else len(CAST)
     if not 2 <= len(panel) <= maximum or len(panel) != len(set(panel)) or any(name not in CAST for name in panel):
         raise ValueError(f"패널 수 또는 이름 확인 필요: {key}")
+    if idea.get("host") not in panel:
+        raise ValueError(f"추천 출연진 중 진행자 한 명을 지정해야 합니다: {key}")
     if category == "weekly" and len(panel) == 4 and not idea.get("panelException", "").strip():
         raise ValueError(f"주간발굴단 4명 편성 이유가 필요합니다: {key}")
     if (not ID.fullmatch(idea["id"]) or idea["status"] not in STATUSES or idea["slot"] not in SLOTS

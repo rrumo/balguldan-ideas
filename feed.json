@@ -38,7 +38,7 @@
           "손야희",
           "루모"
         ],
-        "panelReason": "노피디가 원작에서 지킬 것과 고칠 것을 하나씩 받고, 손야희와 루모가 같은 화면을 보고 각자 의견을 낸다.",
+        "panelReason": "노피디가 원작에서 지킬 것과 고칠 것을 하나씩 받고, 손야희와 루모가 같은 화면을 본 뒤 각자 의견을 낸다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=fEQjKmMCl8I"
         ],
@@ -47,7 +47,8 @@
           "views": 305501,
           "comments": 443,
           "multipleOfMedian": 8.4
-        }
+        },
+        "host": "노피디"
       },
       {
         "title": "산 게임이 서버 종료로 실행조차 안 된다면",
@@ -77,12 +78,13 @@
         "priority": 2,
         "status": "후보",
         "panel": [
-          "출장맨",
+          "루모",
           "유정군",
-          "이솝"
+          "출장맨"
         ],
-        "panelReason": "출장맨이 상황을 설명하고, 유정군과 이솝은 구매자와 제작사 관점에서 최소 조건을 하나씩 고른다.",
-        "evidenceUrls": []
+        "panelReason": "루모가 종료 공지의 조건을 정리하고, 유정군과 출장맨이 구매자와 제작사 관점에서 최소한 남길 기능을 고른다.",
+        "evidenceUrls": [],
+        "host": "루모"
       },
       {
         "title": "GTA6 나온 뒤, 각자 진짜로 켠 게임은 뭐였나",
@@ -117,9 +119,9 @@
         "panel": [
           "노피디",
           "손야희",
-          "지지"
+          "정혁진"
         ],
-        "panelReason": "노피디가 일주일 플레이 기록을 한 명씩 공개하며 손야희와 지지의 선택을 비교한다.",
+        "panelReason": "노피디가 일주일 플레이 기록을 한 명씩 공개하며 손야희와 정혁진의 선택을 비교한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=hMqMPffRJaM",
           "https://www.youtube.com/watch?v=RkmKWZgJ3QA"
@@ -128,7 +130,8 @@
           "url": "https://www.youtube.com/watch?v=hMqMPffRJaM",
           "views": 94034,
           "comments": 262
-        }
+        },
+        "host": "노피디"
       },
       {
         "title": "스팀 10년 명예의 전당, 2026년 지금 다시 깔 게임은?",
@@ -158,11 +161,11 @@
         "priority": 4,
         "status": "후보",
         "panel": [
-          "위즐로",
           "루모",
-          "클라크"
+          "위즐로",
+          "유정군"
         ],
-        "panelReason": "위즐로가 기준 두 가지를 제시하고, 루모와 클라크는 재설치할 작품을 각자 골라 이유를 밝힌다.",
+        "panelReason": "루모가 첫인상과 재설치라는 기준 두 가지를 짚고, 위즐로와 유정군이 각자 한 게임씩 골라 이유를 밝힌다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=0vDoLWz0noE"
         ],
@@ -170,7 +173,8 @@
           "url": "https://www.youtube.com/watch?v=0vDoLWz0noE",
           "views": 77351,
           "comments": 34
-        }
+        },
+        "host": "루모"
       },
       {
         "title": "바이오웨어가 남긴 RPG의 재미, 지금도 어디서 찾을 수 있나",
@@ -200,11 +204,11 @@
         "priority": 5,
         "status": "후보",
         "panel": [
-          "이솝",
+          "노피디",
           "위즐로",
           "정혁진"
         ],
-        "panelReason": "이솝이 동료, 위즐로가 선택의 여파, 정혁진이 퀘스트를 맡고 서로 구체적인 사례와 추천작을 비교한다.",
+        "panelReason": "노피디가 스튜디오 공지를 짧게 정리하고, 위즐로와 정혁진은 기억에 남은 동료와 선택의 사례를 하나씩 가져온다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=SJIzpcHC7UY"
         ],
@@ -212,7 +216,8 @@
           "url": "https://www.youtube.com/watch?v=SJIzpcHC7UY",
           "views": 81881,
           "comments": 242
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "weekly",
@@ -233,11 +238,11 @@
         "priority": 6,
         "status": "후보",
         "panel": [
-          "출장맨",
           "루모",
-          "지지"
+          "출장맨",
+          "정혁진"
         ],
-        "panelReason": "출장맨이 10시간 제한을 제시하고, 루모와 지지가 다른 일정으로 장바구니를 짠다.",
+        "panelReason": "루모가 10시간 제한을 제시하고, 출장맨과 정혁진이 각자 다른 기준으로 연말 장바구니를 짠다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
           "https://www.youtube.com/watch?v=TedvCV1soy8"
@@ -246,7 +251,8 @@
           "url": "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
           "views": 36196,
           "comments": 31
-        }
+        },
+        "host": "루모"
       },
       {
         "category": "weekly",
@@ -279,7 +285,8 @@
           "url": "https://www.youtube.com/watch?v=ezSCtRt0jso",
           "views": 188895,
           "comments": 220
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "weekly",
@@ -300,10 +307,11 @@
         "priority": 8,
         "status": "후보",
         "panel": [
+          "루모",
           "손야희",
           "유정군"
         ],
-        "panelReason": "두 사람이 소장용과 플레이용을 먼저 고른 뒤 선택이 겹치는지 공개한다.",
+        "panelReason": "루모가 같은 예산을 제시하고, 손야희와 유정군이 소장용과 플레이용을 따로 골라 공개한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=xFXo6HkTXWc",
           "https://www.youtube.com/watch?v=xgtdMZ2AtJY"
@@ -312,7 +320,8 @@
           "url": "https://www.youtube.com/watch?v=xFXo6HkTXWc",
           "views": 101317,
           "comments": 134
-        }
+        },
+        "host": "루모"
       },
       {
         "category": "weekly",
@@ -333,11 +342,11 @@
         "priority": 9,
         "status": "후보",
         "panel": [
+          "루모",
           "위즐로",
-          "이솝",
           "손야희"
         ],
-        "panelReason": "위즐로가 사례를 소개하고, 이솝과 손야희가 어느 요소를 빼면 작품이 달라지는지 변론한다.",
+        "panelReason": "루모가 장르 조합에 관한 질문을 던지고, 위즐로와 손야희가 어느 요소를 빼면 작품이 달라지는지 사례로 설득한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=0u7YWKeCqzc"
         ],
@@ -345,7 +354,8 @@
           "url": "https://www.youtube.com/watch?v=0u7YWKeCqzc",
           "views": 84228,
           "comments": 130
-        }
+        },
+        "host": "루모"
       },
       {
         "category": "weekly",
@@ -366,11 +376,11 @@
         "priority": 10,
         "status": "후보",
         "panel": [
+          "노피디",
           "출장맨",
-          "위즐로",
-          "노피디"
+          "위즐로"
         ],
-        "panelReason": "기존 첫 패드 토크 출연 조합의 세 사람이 사용 환경과 패드를 바꾼 계기를 다시 비교한다.",
+        "panelReason": "노피디가 첫 패드 방송을 짚고, 출장맨과 위즐로가 서로 다른 사용 환경에서 패드를 바꾼 계기를 비교한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=A4o9I7F73t8"
         ],
@@ -378,7 +388,8 @@
           "url": "https://www.youtube.com/watch?v=A4o9I7F73t8",
           "views": 11830,
           "comments": 53
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "feature",
@@ -400,10 +411,11 @@
         "priority": 1,
         "status": "후보",
         "panel": [
+          "노피디",
           "손야희",
           "유정군"
         ],
-        "panelReason": "예산과 구매 조건을 동일하게 두고 각자 고른 한 작품을 체험한다.",
+        "panelReason": "노피디가 예산과 구매 조건을 통일하고, 손야희와 유정군은 고른 작품을 직접 체험한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=xgtdMZ2AtJY",
           "https://www.youtube.com/watch?v=xFXo6HkTXWc"
@@ -412,7 +424,8 @@
           "url": "https://www.youtube.com/watch?v=xgtdMZ2AtJY",
           "views": 112181,
           "comments": 75
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "feature",
@@ -434,11 +447,13 @@
         "priority": 2,
         "status": "후보",
         "panel": [
+          "루모",
           "위즐로",
-          "이솝"
+          "정혁진"
         ],
-        "panelReason": "한 명은 잡지에 나온 정보로 추천하고, 다른 한 명은 첫 플레이 뒤 추천 이유를 검증한다.",
-        "evidenceUrls": []
+        "panelReason": "루모가 잡지에 담긴 정보만 제시하고, 위즐로는 그 정보로 작품을 고르며 정혁진은 플레이 뒤 선택을 검증한다.",
+        "evidenceUrls": [],
+        "host": "루모"
       },
       {
         "category": "feature",
@@ -460,10 +475,10 @@
         "status": "후보",
         "panel": [
           "루모",
-          "지지",
-          "정혁진"
+          "정혁진",
+          "손야희"
         ],
-        "panelReason": "세 사람이 다른 한 편씩 맡아 같은 기준표로 90분 체험을 기록한 뒤 비교한다.",
+        "panelReason": "루모가 공통 평가 기준을 설명한다. 세 사람이 서로 다른 게임을 90분씩 해보고 각자 결과를 낸다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=8myrcGaeg0A",
           "https://www.youtube.com/watch?v=0icT5mlrbm8"
@@ -472,7 +487,8 @@
           "url": "https://www.youtube.com/watch?v=8myrcGaeg0A",
           "views": 116964,
           "comments": 74
-        }
+        },
+        "host": "루모"
       },
       {
         "category": "feature",
@@ -498,8 +514,9 @@
           "루모",
           "손야희"
         ],
-        "panelReason": "노피디가 현장 멘트를 찾아오고, 루모와 손야희가 실제 본편을 확보할 수 있는 타이틀의 비교를 맡는다.",
-        "evidenceUrls": []
+        "panelReason": "노피디가 현장 멘트를 정리하고, 루모와 손야희가 구할 수 있는 본편의 플레이 비교를 맡는다.",
+        "evidenceUrls": [],
+        "host": "노피디"
       },
       {
         "category": "feature",
@@ -521,11 +538,11 @@
         "priority": 5,
         "status": "후보",
         "panel": [
+          "노피디",
           "출장맨",
-          "지지",
-          "클라크"
+          "정혁진"
         ],
-        "panelReason": "세 사람에게 같은 시작점을 주되 서로의 선택을 보여주기 전에 각각 촬영한다.",
+        "panelReason": "노피디가 같은 시작 조건과 시간을 안내하고, 세 사람이 서로의 선택을 보기 전에 각자 플레이를 촬영한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=eiZHbN_ROiE",
           "https://www.youtube.com/watch?v=luErTFt5bhE"
@@ -534,7 +551,8 @@
           "url": "https://www.youtube.com/watch?v=eiZHbN_ROiE",
           "views": 37688,
           "comments": 42
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "feature",
@@ -556,11 +574,11 @@
         "priority": 6,
         "status": "후보",
         "panel": [
-          "위즐로",
+          "노피디",
           "출장맨",
           "유정군"
         ],
-        "panelReason": "위즐로가 기기 이름을 가리고 진행하며, 출장맨과 유정군이 같은 구간에서 조작감을 채점한다.",
+        "panelReason": "노피디가 기기 이름과 가격을 가리고 테스트를 진행한다. 출장맨과 유정군은 같은 구간에서 조작감을 각각 채점한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=A4o9I7F73t8"
         ],
@@ -568,7 +586,8 @@
           "url": "https://www.youtube.com/watch?v=A4o9I7F73t8",
           "views": 11830,
           "comments": 53
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "feature",
@@ -590,10 +609,10 @@
         "status": "후보",
         "panel": [
           "루모",
-          "지지",
-          "클라크"
+          "손야희",
+          "정혁진"
         ],
-        "panelReason": "세 사람이 묵혀둔 게임 하나씩을 가져오고 다른 사람의 선택을 대신 변호한다.",
+        "panelReason": "루모가 재판 순서를 진행한다. 세 사람이 묵혀둔 게임을 하나씩 가져오고 다른 사람의 선택을 대신 변호한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=0vDoLWz0noE",
           "https://www.youtube.com/watch?v=2VUHtK4HEx4"
@@ -602,7 +621,8 @@
           "url": "https://www.youtube.com/watch?v=0vDoLWz0noE",
           "views": 77351,
           "comments": 34
-        }
+        },
+        "host": "루모"
       },
       {
         "category": "feature",
@@ -624,11 +644,12 @@
         "priority": 8,
         "status": "후보",
         "panel": [
-          "이솝",
+          "루모",
           "유정군"
         ],
-        "panelReason": "이솝이 사전 문서와 조건을 정리하고, 유정군이 같은 순서로 실행·저장·재시작을 확인한다.",
-        "evidenceUrls": []
+        "panelReason": "루모가 공식 문서와 기기 조건을 설명하고, 유정군이 오프라인 실행·저장·재시작을 순서대로 확인한다.",
+        "evidenceUrls": [],
+        "host": "루모"
       },
       {
         "category": "feature",
@@ -649,10 +670,11 @@
         "priority": 9,
         "status": "후보",
         "panel": [
+          "노피디",
           "손야희",
-          "이솝"
+          "위즐로"
         ],
-        "panelReason": "원작 경험 여부를 촬영 전 확인해 초심자와 경험자 역할을 나눈 뒤, 공략을 공유하기 전에 각자 관찰을 기록한다.",
+        "panelReason": "노피디가 공략을 공유하지 않도록 진행한다. 손야희와 위즐로의 원작 경험을 먼저 확인해 두 플레이 역할을 나눈다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=fEQjKmMCl8I"
         ],
@@ -660,7 +682,8 @@
           "url": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
           "views": 305501,
           "comments": 443
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "feature",
@@ -681,11 +704,13 @@
         "priority": 10,
         "status": "후보",
         "panel": [
+          "루모",
           "위즐로",
           "유정군"
         ],
-        "panelReason": "위즐로가 종료 조건을 계산하고, 유정군과 같은 20분 구간을 각자 끝낸 뒤 다시 시작해 본다.",
-        "evidenceUrls": []
+        "panelReason": "루모가 20분 제한과 재시작 기준을 정하고, 위즐로와 유정군이 각자 게임을 끊고 이어서 해 본다.",
+        "evidenceUrls": [],
+        "host": "루모"
       },
       {
         "category": "other",
@@ -709,7 +734,7 @@
           "노피디",
           "루모"
         ],
-        "panelReason": "노피디가 투표 질문을 고르고, 루모가 방송에서 읽을 이유와 사례를 골라 온다.",
+        "panelReason": "노피디가 투표 질문을 제시하고, 루모가 방송에서 소개할 댓글과 사례를 고른다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=fEQjKmMCl8I"
         ],
@@ -717,7 +742,8 @@
           "url": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
           "views": 305501,
           "comments": 443
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "other",
@@ -738,11 +764,12 @@
         "priority": 2,
         "status": "후보",
         "panel": [
-          "이솝",
-          "지지"
+          "루모",
+          "정혁진"
         ],
-        "panelReason": "두 사람이 한 작품씩 가져와 음악을 듣게 되는 이유를 한 문장으로 말한다.",
-        "evidenceUrls": []
+        "panelReason": "루모가 한 문장 질문으로 시작하고, 두 사람이 게임을 꺼도 기억에 남은 음악을 한 곡씩 소개한다.",
+        "evidenceUrls": [],
+        "host": "루모"
       },
       {
         "category": "other",
@@ -763,10 +790,10 @@
         "priority": 3,
         "status": "후보",
         "panel": [
-          "출장맨",
+          "노피디",
           "손야희"
         ],
-        "panelReason": "출장맨이 게스트를 소개하고, 손야희가 손님과 게임 하나에 얽힌 사례를 후속 질문으로 받는다.",
+        "panelReason": "노피디가 게스트를 소개하고, 손야희는 손님이나 물건에 얽힌 기억을 후속 질문으로 받는다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=xFXo6HkTXWc"
         ],
@@ -774,7 +801,8 @@
           "url": "https://www.youtube.com/watch?v=xFXo6HkTXWc",
           "views": 101317,
           "comments": 134
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "live",
@@ -791,7 +819,7 @@
           "손야희",
           "루모"
         ],
-        "panelReason": "노피디가 후보 발표와 시간을 관리하고, 손야희와 루모가 각각 다른 기준의 추천작을 변호한다.",
+        "panelReason": "노피디가 후보 발표와 시간을 관리하고, 손야희와 루모가 서로 다른 기준으로 추천작을 변호한다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
           "https://www.youtube.com/watch?v=TedvCV1soy8"
@@ -804,7 +832,8 @@
           "repurposeAs": [
             "결승 투표 직전 두 사람의 15초 변론"
           ]
-        }
+        },
+        "host": "노피디"
       },
       {
         "category": "live",
@@ -817,12 +846,12 @@
         "priority": 2,
         "status": "후보",
         "panel": [
-          "출장맨",
+          "루모",
           "유정군",
-          "이솝",
-          "지지"
+          "위즐로",
+          "출장맨"
         ],
-        "panelReason": "출장맨은 진행, 유정군은 실제 조작, 이솝은 선택지 설명, 지지는 채팅 전략 집계를 맡는다.",
+        "panelReason": "루모가 라운드를 진행하고, 유정군은 조작, 위즐로는 선택지 설명, 출장맨은 채팅 투표 집계를 맡는다.",
         "evidenceUrls": [
           "https://www.youtube.com/watch?v=fEQjKmMCl8I",
           "https://www.youtube.com/watch?v=xFXo6HkTXWc"
@@ -835,7 +864,8 @@
           "repurposeAs": [
             "채팅 전략으로 판세가 바뀐 순간"
           ]
-        }
+        },
+        "host": "루모"
       }
     ]
   },
