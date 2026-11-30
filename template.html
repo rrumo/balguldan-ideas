@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="게임발굴단의 방송 소재, 기획영상 아이디어, 근거 영상 모음">
+  <title>게임발굴단 소재 게시판</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root{color-scheme:light;--paper:#f6f5ef;--card:#fff;--ink:#20251e;--muted:#4c584a;--line:#d8ded3;--green:#24563c;--wash:#e6efdf}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+    h1,h2,h3,p,dl,dd{margin:0}
+    h1,h2,h3{letter-spacing:-.035em;line-height:1.24}
+    a{color:var(--green);text-underline-offset:.24em}
+    :focus-visible{outline:3px solid #15623d;outline-offset:4px}
+    [hidden]{display:none!important}
+    .wrap{max-width:1040px;padding:0 24px;margin-inline:auto}
+    header{background:var(--wash);border-bottom:1px solid var(--line)}
+    .hero{padding-block:clamp(36px,7vw,76px) 34px}
+    h1{font-size:clamp(34px,6vw,63px);font-weight:800;line-height:1.1}
+    .date{color:var(--green);font-weight:700;margin-top:16px;font-variant-numeric:tabular-nums}
+    nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0}
+    nav a{display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:9px 13px;text-decoration:none;color:var(--ink);font-weight:650}
+    nav a[aria-current]{color:white;background:var(--green);border-color:var(--green)}
+    nav span{font-size:.84em;font-variant-numeric:tabular-nums}
+    main{padding-block:32px 60px}
+    section>h2{font-size:clamp(25px,4vw,36px);margin-bottom:16px}
+    .intro,.muted{color:var(--muted)}
+    .intro{max-width:760px;margin-bottom:21px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+    details,.resource{background:var(--card);border:1px solid var(--line);border-radius:11px}
+    details:first-child{border-top:3px solid var(--green)}
+    summary{cursor:pointer;padding:18px 20px 16px}
+    summary h3{display:inline;font-size:1.26rem;font-weight:760}
+    summary p{margin:9px 0 0;color:var(--muted)}
+    summary:hover h3{text-decoration:underline;text-underline-offset:.2em}
+    .brief{padding:0 20px 18px}
+    .brief dl{border-top:1px solid var(--line);padding-top:13px}
+    dt{color:var(--green);font-weight:730;margin-top:10px}
+    dd+dt{margin-top:14px}
+    .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;font-weight:650}
+    .filters{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 17px}
+    label{display:flex;align-items:center;gap:8px}
+    select{max-width:55vw;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px}
+    .resource{padding:16px 19px}
+    .resource h3{font-size:1.08rem;margin:5px 0}
+    .resource p{font-size:.92rem;margin-top:5px}
+    .metrics{color:var(--green);font-variant-numeric:tabular-nums;font-weight:650}
+    .controls-note{margin:0 0 12px}
+    @media(max-width:660px){.wrap{padding-inline:16px}.grid{grid-template-columns:1fr}nav a{padding:7px 9px}main{padding-top:24px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="hero">
+        <h1>게임발굴단 소재 게시판</h1>
+        <p class="date">__DATE__</p>
+      </div>
+      <nav aria-label="게시판 메뉴">__NAV__</nav>
+    </div>
+  </header>
+  <main class="wrap">__SECTIONS__</main>
+  <script>
+    const menu = [...document.querySelectorAll('nav a')];
+    const sections = [...document.querySelectorAll('main > section')];
+    function showSection() {
+      const requested = location.hash.slice(1);
+      const active = sections.some(section => section.id === requested) ? requested : 'weekly';
+      sections.forEach(section => { section.hidden = section.id !== active; });
+      menu.forEach(link => {
+        if (link.hash === '#' + active) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    window.addEventListener('hashchange', showSection);
+    showSection();
+    const list = document.querySelector('.resources');
+    const resources = [...list.children];
+    const creator = document.getElementById('creator');
+    const sort = document.getElementById('sort');
+    function filterResources() {
+      let visible = 0;
+      resources.sort((a, b) => sort.value === 'recent'
+        ? b.dataset.time.localeCompare(a.dataset.time) : Number(b.dataset.views) - Number(a.dataset.views));
+      resources.forEach(resource => {
+        resource.hidden = Boolean(creator.value && resource.dataset.creator !== creator.value);
+        if (!resource.hidden) visible++;
+        list.append(resource);
+      });
+      document.getElementById('resource-count').textContent = visible + '개 영상';
+    }
+    [creator, sort].forEach(select => select.addEventListener('change', filterResources));
+    filterResources();
+  </script>
+</body>
+</html>
