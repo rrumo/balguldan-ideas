@@ -1,0 +1,1174 @@
+{
+  "updated": "2026-12-01",
+  "evidenceNote": "11월 25일~12월 1일(한국 시간) 유튜브 일반 영상 표본. 참고 채널 9곳을 조회했으며 숫자는 12월 1일에 확인한 공개 누적 지표입니다. 일부 조회 응답에는 최대 하루의 API 캐시가 포함됩니다.",
+  "ideas": {
+    "items": [
+      {
+        "id": "xenoblade-upgrade-price",
+        "category": "weekly",
+        "title": "산 게임의 프레임이 좋아지는 데 또 돈을 낼까?",
+        "concept": "제노블레이드 3 스위치 2판을 두고 성능 개선과 추가 콘텐츠에 각각 얼마까지 낼지 비교한다.",
+        "sourceUrl": "https://www.nintendo.com/us/whatsnew/watch-the-xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer-ahead-of-the-game-launch-on-dec-3/",
+        "slot": "메인",
+        "minutes": "10-14",
+        "priority": 1,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "루모",
+          "손야희"
+        ],
+        "panelReason": "노피디가 지역별 공지를 정리하고 루모와 손야희가 각자 비용을 낼 기준을 제시한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "닌텐도는 12월 3일 스위치 2판과 기존 보유자용 별도 업그레이드를 안내했다. 국내 가격은 방송 시점에 한국 스토어에서 확인한다.",
+          "differentiator": "가격 안내를 넘어서 성능만 좋아져도 지불할 사람과 콘텐츠 추가를 원하는 사람의 기준을 비교한다.",
+          "suggestedHook": "성능이 좋아진 만큼 돈을 또 받으면, 여러분은 업그레이드해요?",
+          "howToAction": "성능·조작·콘텐츠 개선 세 조건을 적고 각자 유료로 살 최소 조건을 고른다.",
+          "repurposeAs": [
+            "각자 업그레이드에 돈 낼 조건 하나"
+          ]
+        }
+      },
+      {
+        "id": "diablo-returning-player",
+        "category": "weekly",
+        "title": "복귀 버튼 누르기 전에 뭐가 제일 귀찮아요?",
+        "concept": "디아블로 IV 새 시즌을 앞두고 장비, 빌드, 복귀 안내 중 가장 큰 진입 장벽을 꼽는다.",
+        "sourceUrl": "https://news.blizzard.com/ko-kr/article/24316980/iv",
+        "slot": "토크",
+        "minutes": "9-12",
+        "priority": 2,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "이솝",
+          "정혁진"
+        ],
+        "panelReason": "루모가 각자 마지막 플레이 시점을 묻고, 이솝은 복귀자의 질문을, 정혁진은 시즌 변경 요약을 맡는다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "블리자드는 한국 시간 12월 2일 시작 예정인 ‘티리엘의 포석’ 시즌과 3.3.0 변경점을 공개했다.",
+          "differentiator": "새 빌드를 추천하기 전에 복귀를 막는 일을 패널 자신의 경험으로 골라낸다.",
+          "suggestedHook": "잠깐 쉬었다 온 사람한테 새 시즌 숙제를 설명하라면 뭐부터 빼겠어요?",
+          "howToAction": "한 사람이 처음 복귀한 척 질문하고 다른 패널이 60초 안에 필요한 것 세 가지를 말한다.",
+          "repurposeAs": [
+            "내가 돌아가는 조건 하나"
+          ]
+        }
+      },
+      {
+        "id": "psplus-korea-monthly-value",
+        "category": "weekly",
+        "title": "월간 게임에 넣으면 비로소 해보는 장르가 있나",
+        "concept": "PS Plus 한국 12월 월간 게임으로 평소 안 하던 장르에 손을 대게 만드는 조건을 토론한다.",
+        "sourceUrl": "https://blog.ko.playstation.com/2026/11/26/20261126-psplus/",
+        "slot": "오프닝",
+        "minutes": "8-10",
+        "priority": 3,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "위즐로",
+          "유정군"
+        ],
+        "panelReason": "노피디가 두 작품을 소개하고, 위즐로와 유정군이 평소 안 고르는 장르를 하나씩 비교한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=yDJ7uROSF2k"
+        ],
+        "brief": {
+          "whyNow": "12월 1일부터 한국은 드래곤볼 제노버스 2와 Hello Neighbor 두 편을 제공한다. 공식 블로그의 한국 제공 목록 기준이다.",
+          "differentiator": "라인업에 점수를 매기기보다 어떤 조건에서 실제로 설치하게 되는지 확인한다.",
+          "suggestedHook": "친구한테 추천받아도 미루던 게임인데 구독에 들어오면 정말 해볼까요?",
+          "howToAction": "게임마다 클릭, 설치, 첫 플레이 중 넘기 어려운 단계에 각자 표를 주고 지난달 사례 하나를 꺼낸다.",
+          "repurposeAs": [
+            "구독이면 해보는 게임 한 종류"
+          ],
+          "audienceAsking": {
+            "text": "확인한 상위 댓글에는 제노버스 대신 다른 드래곤볼 작품을 기대했다는 의견과 한국 라인업 구성이 아쉽다는 반응이 있었다.",
+            "comments": []
+          }
+        },
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=yDJ7uROSF2k",
+          "views": 51138,
+          "comments": 87
+        }
+      },
+      {
+        "id": "hitman-time-limit",
+        "category": "weekly",
+        "title": "딱 한 번 기회를 줘야 정말 긴장될까",
+        "concept": "HITMAN 기간 한정 이벤트를 계기로 되감기 가능 여부가 도전의 재미를 바꾸는지 따져본다.",
+        "sourceUrl": "https://ioi.dk/es-419/hitman/roadmaps/2026/season-of-bawma",
+        "slot": "참여 코너",
+        "minutes": "8-10",
+        "priority": 4,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "위즐로",
+          "손야희"
+        ],
+        "panelReason": "루모가 기한과 도전 조건을 구분해 소개하고 위즐로와 손야희가 다른 규칙으로 검토한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "IOI는 11월 26일 공개된 시즌 로드맵에서 The Mutiny가 12월 24일까지 진행된다고 안내했다.",
+          "differentiator": "기간을 정해 운영하는 이유와 플레이어가 한 번의 실패를 받아들이는 이유를 구분한다.",
+          "suggestedHook": "되감기가 없어서 명장면이 생겨요, 아니면 못 해서 꺼버려요?",
+          "howToAction": "같은 임무를 앞에 두고 ‘첫 시도만 인정’과 ‘세 번 연습 후 도전’ 중 어떤 규칙을 고를지 결정한다.",
+          "repurposeAs": [
+            "첫 시도만 한 번 vs 연습 세 번"
+          ]
+        }
+      },
+      {
+        "id": "dune-environment-change",
+        "category": "weekly",
+        "title": "사막 생존 게임에 얼음이 들어가면 뭐가 달라질까",
+        "concept": "기존에 익숙하게 쓰던 장비와 이동 수단이 새 환경에서도 통하는지 패널들이 가정해 본다.",
+        "sourceUrl": "https://duneawakening.com/news/free-blood-and-ice-expansion/",
+        "slot": "토크",
+        "minutes": "8-12",
+        "priority": 5,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "유정군",
+          "이솝"
+        ],
+        "panelReason": "노피디가 확장팩 일정을 소개하고, 유정군은 이동을, 이솝은 장비·자원 선택을 맡아 이야기를 나눈다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "Funcom은 무료 Blood and Ice 확장 12월 1일 일정을 공지했고 11월 26일 공개 테스트를 안내했다.",
+          "differentiator": "환경 규칙 하나가 기존 플레이 루틴에 미치는 영향을 중심으로 이야기한다.",
+          "suggestedHook": "지도가 새로 생기는 것과 내가 장비를 바꿔야 하는 것 중 뭐가 더 큰 업데이트일까요?",
+          "howToAction": "각자 생존 게임 하나를 예로 들어 자원·장비·이동 중 달라졌으면 하는 우선순위를 비교한다.",
+          "repurposeAs": [
+            "수집, 이동, 장비 중 어떤 규칙부터 바꿀까"
+          ]
+        }
+      },
+      {
+        "id": "agf-game-preview-screening",
+        "category": "weekly",
+        "title": "직접 못 해봐도 게임이 궁금해지는 상영은 뭘까",
+        "concept": "AGF 상영형 부스를 사례로 화면으로 알 수 있는 것과 직접 조작해야 알 수 있는 것을 비교한다.",
+        "sourceUrl": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+        "slot": "메인",
+        "minutes": "9-12",
+        "priority": 6,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "손야희",
+          "정혁진"
+        ],
+        "panelReason": "루모가 부스 프로그램을 확인하고 손야희와 정혁진이 상영과 조작에서 각각 전달되는 정보를 짚는다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "AGF는 12월 4~6일 예정이며 아스트라에 오라티오 공식 부스 안내서에는 여러 상영관 체험이 올라와 있다.",
+          "differentiator": "이전 지스타 후기와 달리, 주말 현장에 가기 전 상영형 부스를 볼 때의 기준을 정한다.",
+          "suggestedHook": "서서 30분 기다려 본 화면 때문에, 정말 그 게임을 해보고 싶어진 적 있어요?",
+          "howToAction": "패널끼리 영상만 볼 때와 버튼을 직접 누를 때 각각 꼭 확인할 질문을 하나씩 모은다.",
+          "repurposeAs": [
+            "상영관에서 게임이 궁금해지는 장면"
+          ]
+        }
+      },
+      {
+        "id": "dawn-of-war-early-access-days",
+        "category": "weekly",
+        "title": "남들보다 3일 먼저 하는 데 가치를 느낄까",
+        "concept": "던 오브 워 IV의 커맨더 에디션 조기 플레이를 계기로 앞서 접근할 이유와 기다릴 이유를 토론한다.",
+        "sourceUrl": "https://store.steampowered.com/news/app/2272360/view/696530069632321137",
+        "slot": "토크",
+        "minutes": "8-12",
+        "priority": 7,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "이솝",
+          "위즐로"
+        ],
+        "panelReason": "노피디가 에디션에 묶인 혜택을 구분하고, 이솝과 위즐로가 싱글·멀티 각각에서의 가치를 따진다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "퍼블리셔 공지는 커맨더 에디션에 3일 먼저 플레이하는 혜택이 있고 일반 출시는 12월 3일로 안내한다.",
+          "differentiator": "리뷰를 먼저 볼 수 있는지와 친구들의 실제 일정까지 비교한다.",
+          "suggestedHook": "서버가 막 열릴 때 친구들이 다 들어갔다면 3일을 기다릴 수 있을까요?",
+          "howToAction": "스포일러, 멀티 대기열과 친구 접속 시간, 첫 패치 등 각 이유가 실제로 중요했던 상황을 꺼낸다.",
+          "repurposeAs": [
+            "3일 먼저 하기 vs 첫 주말에 같이 하기"
+          ]
+        }
+      },
+      {
+        "id": "gamecast-cohost-chemistry",
+        "category": "weekly",
+        "title": "게임 팟캐스트에서 진행자를 바꾸면 뭐가 살아남나",
+        "concept": "최근 게좋팟 1화와 자동사냥 14화를 보고, 패널이 자연스럽게 말하도록 만드는 진행 방식을 논의한다.",
+        "sourceUrl": "https://www.youtube.com/watch?v=s17_Dd7yLsM",
+        "slot": "토크",
+        "minutes": "8-12",
+        "priority": 8,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "노피디",
+          "위즐로"
+        ],
+        "panelReason": "루모가 두 회차에서 확인한 진행 방식의 차이를 소개하고, 노피디와 위즐로가 각각 맡아본 역할의 관점에서 사례를 낸다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=s17_Dd7yLsM",
+          "https://www.youtube.com/watch?v=7e8LcUyAUZ0"
+        ],
+        "brief": {
+          "whyNow": "최근 7일 표본에 게좋팟의 첫 회와 자동사냥의 신규 출연 회차가 함께 잡혔다.",
+          "differentiator": "다른 팀 평가 대신 우리 방송에서 따라 해볼 진행 습관을 하나 고른다.",
+          "suggestedHook": "진행자가 바뀌어도 그 방송인 걸 바로 알아채게 하는 요소가 있어요?",
+          "howToAction": "같은 30초 소개를 진행자 단독과 패널 질문 한 개를 곁들인 버전으로 짧게 시범 보인다.",
+          "repurposeAs": [
+            "게임 한 줄 소개를 패널이 가로채는 30초"
+          ],
+          "audienceAsking": {
+            "text": "게좋팟 댓글에서 출연자 조합 덕에 대화가 살아난다는 의견과 말투를 통일하면 더 듣기 좋겠다는 제안이 확인됐다.",
+            "comments": []
+          }
+        },
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=s17_Dd7yLsM",
+          "views": 46881,
+          "comments": 77
+        }
+      },
+      {
+        "id": "gta6-mission-friction",
+        "category": "weekly",
+        "title": "오픈월드는 좋은데 미션만 하면 답답한 이유",
+        "concept": "GTA6를 재밌게 했다는 반응과 별개로, 자유롭게 다닐 때와 임무가 시작됐을 때 조작의 자유가 어떻게 느껴지는지 비교한다.",
+        "sourceUrl": "https://www.youtube.com/watch?v=y70JHSROSNU",
+        "slot": "참여 코너",
+        "minutes": "8-12",
+        "priority": 9,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "손야희",
+          "이솝"
+        ],
+        "panelReason": "노피디가 스포일러 없는 질문을 던지고, 손야희와 이솝이 자유 이동과 임무에서 각각 느낀 조건을 비교한다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=y70JHSROSNU",
+          "https://www.youtube.com/watch?v=_Sq7xv09JJs"
+        ],
+        "brief": {
+          "whyNow": "11월 30일 영래기와 GTOPIA가 각각 GTA6 체험 평가를 공개했다. 11월 30일 회차의 플레이 기록 공개와 달리 임무와 자유 이동의 설계 차이를 다룬다.",
+          "differentiator": "이전 GTA6 근황 후속과 달리 오픈월드 안에서도 규칙이 바뀌는 구체적 순간을 다룬다.",
+          "suggestedHook": "도시는 다 열어놨는데 왜 미션에 들어가면 버튼을 정해주는 걸까요?",
+          "howToAction": "직접 플레이하거나 영상으로 검증한 사례만 놓고, 자유가 많아서 재미있었던 순간과 제한 덕에 연출이 좋아진 순간을 비교한다.",
+          "repurposeAs": [
+            "게임은 재밌는데 미션만 하면 답답한 순간"
+          ],
+          "audienceAsking": {
+            "text": "확인한 댓글에는 게임을 재미있게 즐겼지만 임무의 제약이나 과거 시리즈와의 느낌 차이는 아쉽다는 의견이 있었다.",
+            "comments": []
+          }
+        },
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=y70JHSROSNU",
+          "views": 111366,
+          "comments": 629
+        },
+        "pastCoverage": "11월 30일 ‘GTA6 나온 뒤, 각자 진짜로 켠 게임은 뭐였나’는 패널의 주간 플레이 기록에 관한 기획이었다."
+      },
+      {
+        "id": "character-silhouette-gameplay",
+        "category": "weekly",
+        "title": "얼굴을 가려도 그 캐릭터를 바로 알아볼 수 있을까",
+        "concept": "캐릭터 외형을 다룬 해외·국내 신작 모음에서 출발해 전투 실루엣과 동작으로 기억나는 게임 캐릭터를 고른다.",
+        "sourceUrl": "https://www.youtube.com/watch?v=9wMsUM1fclI",
+        "slot": "토크",
+        "minutes": "8-11",
+        "priority": 10,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "정혁진",
+          "손야희"
+        ],
+        "panelReason": "루모가 설명 순서를 진행하고, 정혁진과 손야희가 서로 다른 장르의 사례를 꺼낸다.",
+        "evidenceUrls": [
+          "https://www.youtube.com/watch?v=9wMsUM1fclI"
+        ],
+        "brief": {
+          "whyNow": "듀리가 11월 30일 캐릭터 외형을 중심으로 2027년 스팀 신작을 묶어 공개했다. 영상의 유행 해석을 업계 전체의 사실로 사용하지 않는다.",
+          "differentiator": "미형 여부가 아니라 화면에서 행동을 읽고 캐릭터를 알아보는 기준을 묻는다.",
+          "suggestedHook": "얼굴을 안 보여주고 한 걸음만 걷게 해도 이름을 맞힐 수 있어요?",
+          "howToAction": "패널마다 실제 플레이한 캐릭터 하나를 정해, 외형 대신 행동과 실루엣만으로 알아본 이유를 설명한다.",
+          "repurposeAs": [
+            "동작만 설명하는 캐릭터 맞히기"
+          ]
+        },
+        "signal": {
+          "url": "https://www.youtube.com/watch?v=9wMsUM1fclI",
+          "views": 49926,
+          "comments": 115
+        }
+      },
+      {
+        "id": "hela-one-road-two-players",
+        "category": "feature",
+        "title": "길을 못 찾는 두 사람이 서로 가르쳐주면",
+        "concept": "Hela의 같은 구간에서 한 사람은 화면 분할로, 다음 사람은 제한 시간 동안 다른 길을 먼저 찾는다. 각자 장애물을 설명하는 방식을 교차 편집한다.",
+        "sourceUrl": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
+        "slot": "기획",
+        "minutes": "12-16",
+        "priority": 1,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "손야희",
+          "유정군"
+        ],
+        "panelReason": "노피디가 같은 출발 조건을 안내하고 손야희와 유정군이 서로 다른 탐색을 녹화한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "11월 30일 Xbox Wire는 Hela의 화면 분할·온라인 협동과 12월 1일 출시 일정을 소개했다.",
+          "differentiator": "협동 기능을 소개하는 대신 두 플레이어가 정보를 전달하는 순간을 비교한다.",
+          "suggestedHook": "같은 장애물을 보고도 두 사람이 전혀 다른 물건을 집는다면요?",
+          "howToAction": "출시와 분할 화면을 확인한 뒤 같은 구간에서 먼저 찾은 길, 도움 요청, 역할 교대를 기록한다.",
+          "repurposeAs": [
+            "자연스럽게 역할이 갈리는 25초"
+          ]
+        }
+      },
+      {
+        "id": "grimkeep-dice-decision",
+        "category": "feature",
+        "title": "같은 주사위도 먼저 든 아이템이 결과를 바꿀까",
+        "concept": "GrimKeep 첫 런에서 한 사람은 즉시 효과, 다른 사람은 조합을 우선해 어떤 선택이 막힌 판을 푸는지 기록한다.",
+        "sourceUrl": "https://store.steampowered.com/app/3509380/GrimKeep/",
+        "slot": "기획",
+        "minutes": "10-14",
+        "priority": 2,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "정혁진"
+        ],
+        "panelReason": "루모가 규칙을 소개한 뒤 두 사람이 각자 한 번씩 진행하고 결과가 갈린 선택을 설명한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "개발사가 운영하는 Steam 페이지에 11월 30일 출시와 주사위·아이템 조합 방식이 공개돼 있다.",
+          "differentiator": "승패 하나를 단정하는 대신 선택 과정과 무작위 요소를 함께 드러낸다.",
+          "suggestedHook": "눈이 안 붙은 건 운인데, 다음 수까지 운이었을까요?",
+          "howToAction": "서로 다른 런은 카운트와 발견 순서를 같이 보여주고, 고른 이유와 선택을 되돌릴 한 지점을 화면에 표시한다.",
+          "repurposeAs": [
+            "두 사람이 반대로 고른 첫 아이템"
+          ]
+        }
+      },
+      {
+        "id": "kingdom-pharaoh-first-five-nights",
+        "category": "feature",
+        "title": "왕국의 첫 5일, 방어에 투자할까 이동에 투자할까",
+        "concept": "Pharaoh Lands에서 두 플레이어가 방어와 이동을 각각 먼저 확보한 뒤 같은 목표까지 걸리는 밤을 비교한다.",
+        "sourceUrl": "https://store.steampowered.com/app/4742120/",
+        "slot": "기획",
+        "minutes": "12-17",
+        "priority": 3,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "이솝",
+          "위즐로"
+        ],
+        "panelReason": "노피디가 목표와 기록을 정리하고, 이솝과 위즐로가 방어 중심과 이동 중심 플레이를 나눠 맡는다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "Steam 공식 DLC 페이지는 12월 1일 일정을 안내하고, 본편이 필요하다고 명시한다.",
+          "differentiator": "새로운 유닛 목록 소개보다 초반 자원 선택이 만들어낸 장면을 보여준다.",
+          "suggestedHook": "성벽에 돈을 먼저 다 쓰면 다섯 번째 밤에도 살아남을까요?",
+          "howToAction": "DLC 구동을 확인한 뒤 출발 섬과 목표를 고정한다. 첫 위기 시점, 남은 코인, 새 구역 진입을 기록한다.",
+          "repurposeAs": [
+            "같은 밤에 한쪽만 먼저 무너진 이유"
+          ]
+        }
+      },
+      {
+        "id": "hark-draw-the-map",
+        "category": "feature",
+        "title": "지도 없이 30분, 둘이 그린 길을 겹쳐보면",
+        "concept": "HARK THE GHOUL 데모 같은 출발지에서 각자가 손그림으로 길과 지름길을 표시한다.",
+        "sourceUrl": "https://store.steampowered.com/app/3132850/HARK_THE_GHOUL_Demo/",
+        "slot": "기획",
+        "minutes": "10-15",
+        "priority": 4,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "손야희",
+          "이솝"
+        ],
+        "panelReason": "루모가 시간과 규칙을 고정하고, 손야희와 이솝이 각자 지도를 그려 기억한 장소를 소개한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "Steam에 본편과 별도로 실행할 수 있는 공식 데모가 있다. 영상은 정식 버전 평가와 구분한다.",
+          "differentiator": "데모 스토리 요약 대신 게임이 길을 기억하게 만드는 지점을 두 시점으로 보여준다.",
+          "suggestedHook": "한쪽 지도에만 출구가 있으면 누가 잘못 걸은 걸까요?",
+          "howToAction": "공략을 보지 않고 같은 지점에서 30분 플레이한다. 교차로에 메모한 기준과 처음 길을 잃은 장면을 지도 위에 겹친다.",
+          "repurposeAs": [
+            "같은 던전인데 전혀 다른 손그림"
+          ]
+        }
+      },
+      {
+        "id": "hadean-cards-vs-positions",
+        "category": "feature",
+        "title": "좋은 카드를 먼저 잡을까, 배치부터 만질까",
+        "concept": "Hadean Tactics에서 카드 효과를 먼저 읽는 사람과 위치를 먼저 바꾸는 사람의 첫 패배를 되감는다.",
+        "sourceUrl": "https://store.steampowered.com/app/1260590/Hadean_Tactics/",
+        "slot": "기획",
+        "minutes": "12-16",
+        "priority": 5,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "위즐로",
+          "정혁진"
+        ],
+        "panelReason": "노피디가 비교 조건을 안내하고, 위즐로와 정혁진이 덱과 배치를 우선하며 플레이한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "스팀의 개발사 설명에 덱빌딩과 오토배틀러의 조합이 명시돼 있다. 닌텐도 한국 소프트웨어 목록에도 스위치판이 올라와 있다.",
+          "differentiator": "한 장의 강한 카드보다 첫 화면에서 어떤 정보가 읽히는지 확인한다.",
+          "suggestedHook": "둘 다 같은 적한테 졌는데 패배 이유가 같은지 봅시다.",
+          "howToAction": "가능한 같은 플랫폼·시작 조건으로 진행한 뒤 각각 첫 패배 장면을 정지해, 놓친 카드나 칸을 하나씩 찾는다.",
+          "repurposeAs": [
+            "한 칸 움직였더니 읽히기 시작한 전투"
+          ]
+        }
+      },
+      {
+        "id": "rayman-no-spoiler-coop",
+        "category": "feature",
+        "title": "원작을 아는 사람이 입을 다물고 같이 하면",
+        "concept": "레이맨 레전드 리톨드에서 원작 경험자와 초심자가 설명 없이 진행하다 어떤 순간에 협동이 깨지는지 녹화한다.",
+        "sourceUrl": "https://www.ubisoft.com/en-us/games/rayman-legends-retold",
+        "slot": "기획",
+        "minutes": "12-16",
+        "priority": 6,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "손야희",
+          "유정군"
+        ],
+        "panelReason": "루모가 상태와 시간을 확인하고, 손야희·유정군의 원작 경험에 따라 두 역할을 나눈다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "유비소프트는 리톨드의 12월 3일 출시 일정을 안내한다. 실제 모드와 스테이지는 출시본에서 확인한다.",
+          "differentiator": "그래픽 전후 비교 대신 숙련자의 사전 지식이 협동에 어떻게 묻어나는지 본다.",
+          "suggestedHook": "저 사람은 길을 아는데 저는 힌트를 못 받습니다. 그래도 같이 깰 수 있을까요?",
+          "howToAction": "둘의 원작 경험을 먼저 확인한다. 협동 가능한 구간을 골라 말없이 한 번, 짧게 소통하며 한 번 진행한다.",
+          "repurposeAs": [
+            "길을 알면서 설명을 참는 순간"
+          ]
+        }
+      },
+      {
+        "id": "book-nook-same-shelf",
+        "category": "feature",
+        "title": "같은 책장, 둘이 완전히 다른 이야기를 꾸밀까",
+        "concept": "Book Nook에서 같은 주제와 시간으로 미니어처 공간을 꾸미고, 제3자가 장면만 보고 무슨 일이 일어났는지 맞힌다.",
+        "sourceUrl": "https://store.steampowered.com/app/4414620/Book_Nook?l=english",
+        "slot": "기획",
+        "minutes": "9-13",
+        "priority": 7,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "손야희",
+          "정혁진"
+        ],
+        "panelReason": "노피디가 제시어를 고르고 손야희와 정혁진이 따로 만든 장면을 추리한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "Malapata Studio가 Steam에 12월 1일 출시 일정을 게시했다. 플레이 가능 여부 확인 뒤 촬영한다.",
+          "differentiator": "완성작을 구경하는 데서 끝내지 않고 배치가 얼마나 이야기를 전달하는지 시험한다.",
+          "suggestedHook": "책장만 봐도 여기에 누가 살았는지 알아챌 수 있을까요?",
+          "howToAction": "서로의 화면을 보지 않고 같은 장면 제시어로 15분씩 편집한다. 설명 전에 진행자가 물건 세 개로 추리한다.",
+          "repurposeAs": [
+            "말 안 하고 공개하는 두 개의 책장"
+          ]
+        }
+      },
+      {
+        "id": "edge-of-memories-voice-controls",
+        "category": "feature",
+        "title": "같은 전투를 한국어 음성과 자막으로 보면",
+        "concept": "Edge of Memories의 스팀판을 기준으로 초반 전투와 대화에서 음성 설정이 정보 읽기에 주는 차이를 확인한다.",
+        "sourceUrl": "https://store.steampowered.com/app/2738170/Edge_of_Memories/?l=koreana",
+        "slot": "기획",
+        "minutes": "10-15",
+        "priority": 8,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "이솝",
+          "위즐로"
+        ],
+        "panelReason": "루모가 같은 구간을 선정하고, 이솝과 위즐로는 설정별 놓친 정보를 각각 기록한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "한국어 Steam 페이지는 12월 3일 일정과 한국어 인터페이스·음성·자막 지원을 표시한다. 출시본의 선택 가능 조합은 녹화 전에 확인한다.",
+          "differentiator": "번역 문장을 평가하기보다는 전투 중 정보가 전달되는 타이밍을 비교한다.",
+          "suggestedHook": "싸우느라 화면을 못 읽을 때, 어떤 정보는 귀에 먼저 들어올까요?",
+          "howToAction": "같은 버전과 전투에서 한국어 음성 중심과 자막을 읽는 조건을 비교한다. 조작 힌트와 파티 상황 이해를 직후 질문한다.",
+          "repurposeAs": [
+            "전투 중 놓친 한 줄이 무엇이었나"
+          ]
+        }
+      },
+      {
+        "id": "blind-descent-shared-route",
+        "category": "feature",
+        "title": "동굴에서 서로 보고 있는 길을 말로 그릴 수 있나",
+        "concept": "Blind Descent의 협동 구간에서 짧은 지시와 장소 설명 방식이 합류 시간과 길 찾기에 어떤 영향을 주는지 비교한다.",
+        "sourceUrl": "https://store.steampowered.com/app/1209970/Blind_Descent/",
+        "slot": "기획",
+        "minutes": "12-18",
+        "priority": 9,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "유정군",
+          "이솝"
+        ],
+        "panelReason": "노피디가 같은 시작 조건을 잡고 유정군과 이솝이 설명자와 탐색자 역할을 바꿔 본다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "개발사 Steam 페이지에 12월 2일 앞서 해보기 일정과 협동 생존 방식이 소개된다. 스팀 기준 날짜다.",
+          "differentiator": "앞서 해보기의 완성도를 단정하지 않고 한 가지 협동 문제를 검증한다.",
+          "suggestedHook": "‘이쪽’이라고 세 번 말해도 둘이 같은 데로 갈까요?",
+          "howToAction": "버전과 시작 지점을 맞추고, 방향만 전할 때와 지형·눈에 띄는 물건을 함께 말할 때를 각각 녹화한다.",
+          "repurposeAs": [
+            "‘여기’가 서로 달랐던 순간"
+          ]
+        }
+      },
+      {
+        "id": "freestyle-two-offball-assignments",
+        "category": "feature",
+        "title": "공을 잡지 않는 역할만 골라도 경기를 바꿀까",
+        "concept": "프리스타일 풋볼 2의 같은 역할로 공을 요구하는 경기와 공간을 내주는 경기를 비교한다.",
+        "sourceUrl": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/",
+        "slot": "기획",
+        "minutes": "12-16",
+        "priority": 10,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "유정군",
+          "정혁진"
+        ],
+        "panelReason": "루모가 비교 기준을 정하고 유정군과 정혁진이 각각 공간과 공을 먼저 의식한 경기를 기록한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "Xbox Wire는 12월 3일 일정과 서로 다른 역할·기술을 쓰는 5대5 온라인 경기를 소개했다. 모드와 일정은 촬영 전 다시 확인한다.",
+          "differentiator": "능력치와 캐릭터 등급보다 공을 받지 않을 때 하는 일을 보여준다.",
+          "suggestedHook": "공을 거의 안 잡고도 팀에서 제일 필요한 사람이 될 수 있을까요?",
+          "howToAction": "공개 가능한 게임 화면에서 같은 역할로 두 판을 찍는다. 패스받기 전 움직임과 동료가 쓸 공간이 생긴 구간을 모은다.",
+          "repurposeAs": [
+            "공을 건드리지 않았는데 공격이 풀린 장면"
+          ]
+        }
+      },
+      {
+        "id": "live-d4-one-run-three-decisions",
+        "category": "live",
+        "title": "복귀자 첫 던전에서 채팅이 바꿔 줄 세 결정",
+        "concept": "디아블로 IV 새 시즌에 복귀한 패널이 첫 던전을 시작한다. 무엇이 바뀌었는지 파악하는 동안 채팅은 지정한 세 순간에만 조언한다.",
+        "sourceUrl": "https://news.blizzard.com/ko-kr/article/24316980/iv",
+        "slot": "라이브",
+        "minutes": "45-60",
+        "priority": 1,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "유정군",
+          "정혁진"
+        ],
+        "panelReason": "노피디가 투표와 시간을 진행하고, 유정군은 복귀 플레이를, 정혁진은 전후 기록과 패치 확인을 맡는다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "블리자드는 ‘티리엘의 포석’ 한국 시작 시점과 3.3.0 변경점, 시즌 콘텐츠를 공지했다. 실제 시즌이 열린 뒤 진행한다.",
+          "differentiator": "루틴을 토크에서 설명하는 대신, 실제 복귀 난관을 시청자가 고쳐보는 방송이다.",
+          "suggestedHook": "채팅이 딱 세 번만 도와줄 수 있어요. 첫 판을 언제 살릴까요?",
+          "howToAction": "패치 적용을 확인한 뒤 첫 장비 교체, 진입 직전, 첫 실패 등 정한 시점에서 투표한다. 패널은 표를 받은 뒤 자기 선택과의 차이를 말한다.",
+          "repurposeAs": [
+            "조언 세 번 중 결과를 바꾼 한 번"
+          ]
+        }
+      },
+      {
+        "id": "live-ace-combat-coop-radio",
+        "category": "live",
+        "title": "같이 날기만 하는 팀과 말이 통하는 팀의 차이",
+        "concept": "ACE COMBAT ONLINE 협동에서 같은 목표를 최소 대화와 역할을 합의한 대화로 시도해 진행 차이를 본다.",
+        "sourceUrl": "https://en.bandainamcoent.eu/ace-combat/news/feeling-little-excited-ace-combat-online-season-two-starting-soon",
+        "slot": "라이브",
+        "minutes": "45-55",
+        "priority": 2,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "이솝",
+          "위즐로"
+        ],
+        "panelReason": "루모가 실험 조건과 채팅을 진행하고, 이솝과 위즐로는 서로 한 번씩 먼저 콜을 맡아 플레이한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "반다이남코는 온라인 시즌 2 첫 이벤트를 12월 1일 오후 5시 한국 시간으로 안내했다. 비교 임무는 실제로 선택 가능한 협동 모드에서 고른다.",
+          "differentiator": "기체 성능 순위보다 협동 대화에서 다음 행동이 얼마나 빨리 정해지는지 보여준다.",
+          "suggestedHook": "출격은 같이 했는데 서로 다른 데를 보고 있으면 팀일까요?",
+          "howToAction": "가능한 같은 모드와 조건으로 진행한다. 채팅이 첫 역할을 던지고 두 플레이어는 제한 대화와 역할 공유의 장단점을 각각 말한다.",
+          "repurposeAs": [
+            "두 사람의 콜이 동시에 엇갈린 순간"
+          ]
+        }
+      },
+      {
+        "id": "short-subnautica-before-first-dive",
+        "category": "other",
+        "title": "첫 잠수 직전 예상과 물에 들어간 뒤 표정",
+        "concept": "Subnautica 2의 Tar Trek 패치에서 본인 예상 한 문장과 잠수 후 실제 탐색 첫인상을 두 컷으로 붙인다.",
+        "sourceUrl": "https://store.steampowered.com/news/app/1962700/view/670635005516449697",
+        "slot": "쇼츠",
+        "minutes": "1",
+        "priority": 1,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "손야희"
+        ],
+        "panelReason": "루모가 예측 질문과 컷 두 개를 진행하고 손야희가 첫 잠수 플레이와 첫인상을 맡는다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "개발사가 Steam 뉴스에서 Tar Trek 앞서 해보기 업데이트와 트레일러를 안내했다. 다운로드와 적용을 확인한 다음 촬영한다.",
+          "differentiator": "업데이트 요약보다 한 번의 예상과 행동이 바뀌는 장면을 남긴다.",
+          "suggestedHook": "들어가기 전 예측 한 줄. 첫 잠수 뒤에 그대로일까요?",
+          "howToAction": "출발 전 예상 하나를 녹음하고 처음 예상이 빗나간 순간을 찍는다. 스포일러 없이 버전과 앞서 해보기임을 자막에 넣는다.",
+          "repurposeAs": [
+            "마지막 컷에 예상과 실제를 나란히"
+          ]
+        }
+      },
+      {
+        "id": "poll-agf-one-queue",
+        "category": "other",
+        "title": "AGF에서 딱 하나만 기다릴 수 있다면",
+        "concept": "시연·상영·굿즈·무대 중 시청자가 기다릴 만하다고 고르는 곳을 투표로 받는다.",
+        "sourceUrl": "https://www.agfkorea.com/event?idx=1",
+        "slot": "커뮤니티",
+        "minutes": "3-5",
+        "priority": 2,
+        "status": "후보",
+        "host": "노피디",
+        "panel": [
+          "노피디",
+          "위즐로"
+        ],
+        "panelReason": "노피디가 투표를 열고 위즐로가 결과와 이유를 현장 질문으로 옮긴다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "AGF 공식 행사 일정은 12월 4일부터 6일까지다.",
+          "differentiator": "팀이 정해 둔 동선 대신 시청자가 관심을 보인 장소를 우선 확인한다.",
+          "suggestedHook": "줄 하나만 설 수 있다면 어디부터 가겠어요?",
+          "howToAction": "선택지 네 개와 ‘최대 몇 분’ 후속 댓글을 받는다. 1·2위의 이유를 각각 현장에서 확인할 질문 한 문장으로 바꾼다.",
+          "repurposeAs": [
+            "현장 가기 전에 읽는 투표 결과"
+          ]
+        }
+      },
+      {
+        "id": "guest-monster-design-language",
+        "category": "other",
+        "title": "몬스터 이름의 말장난은 번역하면 어떻게 될까",
+        "concept": "드래곤 퀘스트 몬스터즈4 새 소식을 계기로 게임 현지화 경험자에게 몬스터 이름 사례를 묻는다.",
+        "sourceUrl": "https://www.dragonquest.jp/news/detail/4310/",
+        "slot": "섭외",
+        "minutes": "12-18",
+        "priority": 3,
+        "status": "후보",
+        "host": "루모",
+        "panel": [
+          "루모",
+          "손야희"
+        ],
+        "panelReason": "루모가 섭외와 진행을 맡고 손야희가 시리즈 사례와 후속 질문을 준비한다.",
+        "evidenceUrls": [],
+        "brief": {
+          "whyNow": "스퀘어에닉스는 11월 27일부터 새 TV 광고를 방영한다고 공개했다.",
+          "differentiator": "섭외 전 내부 작업을 가정하지 않고 공개 사례로 번역 결정을 듣는다.",
+          "suggestedHook": "이름만 들어도 잡아보고 싶은 몬스터, 번역할 때 뭐부터 살리나요?",
+          "howToAction": "공개가 가능한 이름 사례 세 개를 미리 정한다. 게스트 섭외가 확정되면 발음·말장난·세계관 중 무엇을 선택하는지 질문한다.",
+          "repurposeAs": [
+            "이름 하나를 두 가지 방향으로 옮겨보기"
+          ]
+        }
+      }
+    ]
+  },
+  "posts": [
+    {
+      "title": "GTA6 진짜로 재밌는거 맞음?",
+      "displayName": "영래기",
+      "url": "https://www.youtube.com/watch?v=y70JHSROSNU",
+      "timestamp": "2026-11-30T18:30:19+09:00",
+      "engagement": {
+        "views": 111366,
+        "likes": 699,
+        "replies": 629
+      },
+      "text": "11월 30일 공개된 플레이 감상 영상. 확인한 상위 댓글에는 재미를 느꼈지만 임무의 제약이나 시리즈 느낌의 변화는 아쉽다는 반응이 있었다.",
+      "usedBy": [
+        "gta6-mission-friction"
+      ]
+    },
+    {
+      "title": "넥슨이 자신있게 들고 온 게임, '아주르 프로밀리아' [게좋팟 1화]",
+      "displayName": "영래기",
+      "url": "https://www.youtube.com/watch?v=s17_Dd7yLsM",
+      "timestamp": "2026-11-25T18:00:35+09:00",
+      "engagement": {
+        "views": 46881,
+        "likes": 329,
+        "replies": 77
+      },
+      "text": "영래기의 첫 게임 팟캐스트 회차. 확인한 댓글에는 진행자의 질문과 함께 이야기하는 출연자 구성을 언급한 반응이 있었다.",
+      "usedBy": [
+        "gamecast-cohost-chemistry"
+      ]
+    },
+    {
+      "title": "자동사냥#14 | 자동사냥 뉴페이스 등장 (feat. 김주용, 이종범, 이낙준, 장홍제, 고왕철)",
+      "displayName": "중년게이머 김실장",
+      "url": "https://www.youtube.com/watch?v=7e8LcUyAUZ0",
+      "timestamp": "2026-11-27T18:00:09+09:00",
+      "engagement": {
+        "views": 227572,
+        "likes": 1952,
+        "replies": 380
+      },
+      "text": "새로운 패널이 참여한 자동사냥 14화. 확인한 상위 댓글에는 새 출연자와 진행 조합을 반긴 반응이 있었다.",
+      "usedBy": [
+        "gamecast-cohost-chemistry"
+      ]
+    },
+    {
+      "title": "떴다!!! 플스 연말 세일🎉 역대 최저가&첫 할인 AAA급 게임 추천",
+      "displayName": "쎈축용쓰TV",
+      "url": "https://www.youtube.com/watch?v=ElMszzvvyR0",
+      "timestamp": "2026-11-30T15:54:30+09:00",
+      "engagement": {
+        "views": 66683,
+        "likes": 476,
+        "replies": 63
+      },
+      "text": "플레이스테이션 연말 할인작을 고른 영상. 현재 가격과 행사 기간은 스토어에서 별도 확인이 필요하다.",
+      "usedBy": []
+    },
+    {
+      "title": "12월 신작 게임 총정리🎮 올해 마지막 기대작은?! [플스,PC,스위치,엑스박스]",
+      "displayName": "쎈축용쓰TV",
+      "url": "https://www.youtube.com/watch?v=I7vIBm4SmWQ",
+      "timestamp": "2026-11-29T09:20:25+09:00",
+      "engagement": {
+        "views": 41087,
+        "likes": 200,
+        "replies": 33
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "플스 20주년 특가 할인!!!🎉+초대형 블프 세일 마지막 게임 추천 BEST",
+      "displayName": "쎈축용쓰TV",
+      "url": "https://www.youtube.com/watch?v=kZaN7Pa7sM4",
+      "timestamp": "2026-11-28T14:18:12+09:00",
+      "engagement": {
+        "views": 74416,
+        "likes": 447,
+        "replies": 34
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "역대급!!! 블랙프라이데이 떴다🎉 2026 스팀 블프 세일 총정리! 초대박 할인 게임 추천 20개 (+무료게임 2개)",
+      "displayName": "쎈축용쓰TV",
+      "url": "https://www.youtube.com/watch?v=0vDoLWz0noE",
+      "timestamp": "2026-11-27T16:00:08+09:00",
+      "engagement": {
+        "views": 82353,
+        "likes": 269,
+        "replies": 36
+      },
+      "text": "스팀 블랙프라이데이 할인작과 무료 게임을 소개한다.",
+      "usedBy": []
+    },
+    {
+      "title": "이번달은 좀...🎮 플스 12월 월간 게임 총정리 [PS Plus 12월 무료 게임]",
+      "displayName": "쎈축용쓰TV",
+      "url": "https://www.youtube.com/watch?v=yDJ7uROSF2k",
+      "timestamp": "2026-11-26T13:23:57+09:00",
+      "engagement": {
+        "views": 51138,
+        "likes": 260,
+        "replies": 87
+      },
+      "text": "쎈축용쓰TV의 PS Plus 한국 12월 월간 게임 소개. 확인한 댓글에는 드래곤볼의 다른 타이틀을 기대했다는 반응이 있었다.",
+      "usedBy": [
+        "psplus-korea-monthly-value"
+      ]
+    },
+    {
+      "title": "미친 갓성비ㄷㄷ 플스 블랙프라이데이 세일🔥 17,000원 미만 꿀할인 게임 추천",
+      "displayName": "쎈축용쓰TV",
+      "url": "https://www.youtube.com/watch?v=ySEstbJEbBo",
+      "timestamp": "2026-11-25T17:05:48+09:00",
+      "engagement": {
+        "views": 69958,
+        "likes": 424,
+        "replies": 28
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6에 베데스다 초비상… 붉은사막도 못 넘나 외 | 게임 헤드라인",
+      "displayName": "모험러의 어드벤처",
+      "url": "https://www.youtube.com/watch?v=v4DSxsj027M",
+      "timestamp": "2026-11-30T16:30:11+09:00",
+      "engagement": {
+        "views": 49974,
+        "likes": 617,
+        "replies": 333
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6 출시 1주일, 업계 반토막 속출… 스팀만 무풍지대 외 | 게임 헤드라인",
+      "displayName": "모험러의 어드벤처",
+      "url": "https://www.youtube.com/watch?v=hMqMPffRJaM",
+      "timestamp": "2026-11-29T16:30:27+09:00",
+      "engagement": {
+        "views": 102885,
+        "likes": 649,
+        "replies": 274
+      },
+      "text": "GTA6 출시 첫 주를 다룬 여러 뉴스와 업계 이야기를 엮었다.",
+      "usedBy": []
+    },
+    {
+      "title": "왜 붉은사막은 욕먹고, GTA 6는 찬양받나… 같은 오픈월드, 다른 잣대 외 | 게임 헤드라인",
+      "displayName": "모험러의 어드벤처",
+      "url": "https://www.youtube.com/watch?v=MnfCD3Fo_mQ",
+      "timestamp": "2026-11-28T16:30:36+09:00",
+      "engagement": {
+        "views": 72819,
+        "likes": 746,
+        "replies": 665
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6 PC판 전쟁… MS 깃허브 대참사와 위쳐 4의 선언 외 | 게임 헤드라인",
+      "displayName": "모험러의 어드벤처",
+      "url": "https://www.youtube.com/watch?v=ItnDAob69Zg",
+      "timestamp": "2026-11-27T16:30:32+09:00",
+      "engagement": {
+        "views": 37646,
+        "likes": 423,
+        "replies": 202
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6 PC 포팅 속도 미쳤다… 그런데 그래픽카드가 없다 외 | 게임 헤드라인",
+      "displayName": "모험러의 어드벤처",
+      "url": "https://www.youtube.com/watch?v=odPlBRMH584",
+      "timestamp": "2026-11-26T16:30:04+09:00",
+      "engagement": {
+        "views": 72518,
+        "likes": 579,
+        "replies": 430
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6급으로 진화한다는 위쳐 4… CDPR 또 입방정 논쟁 외 | 게임 헤드라인",
+      "displayName": "모험러의 어드벤처",
+      "url": "https://www.youtube.com/watch?v=_DO5yNczHdA",
+      "timestamp": "2026-11-25T16:30:32+09:00",
+      "engagement": {
+        "views": 53969,
+        "likes": 496,
+        "replies": 305
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6, 정말 이 정도로 극찬할 게임일까? 직접 해본 솔직 리뷰!",
+      "displayName": "게임잡지 GTOPIA",
+      "url": "https://www.youtube.com/watch?v=_Sq7xv09JJs",
+      "timestamp": "2026-11-30T17:34:58+09:00",
+      "engagement": {
+        "views": 25388,
+        "likes": 171,
+        "replies": 143
+      },
+      "text": "최근 공개된 GTOPIA의 GTA6 플레이 리뷰. 플레이 판단은 채널의 평가로 다뤘다.",
+      "usedBy": [
+        "gta6-mission-friction"
+      ]
+    },
+    {
+      "title": "2부) GTA 6 하다가 진짜 놀랐습니다ㅋㅋ 직접 만난 이스터에그와 숨겨진 이벤트 19가지!",
+      "displayName": "게임잡지 GTOPIA",
+      "url": "https://www.youtube.com/watch?v=Oo9whbPcNqo",
+      "timestamp": "2026-11-29T17:00:04+09:00",
+      "engagement": {
+        "views": 18082,
+        "likes": 73,
+        "replies": 6
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "앞으로 어떤 한국 게임이 나올까? 지금 주목할 K-게임 기대작 TOP 10!",
+      "displayName": "게임잡지 GTOPIA",
+      "url": "https://www.youtube.com/watch?v=0icT5mlrbm8",
+      "timestamp": "2026-11-27T16:00:03+09:00",
+      "engagement": {
+        "views": 96290,
+        "likes": 286,
+        "replies": 67
+      },
+      "text": "앞으로 나올 한국 게임 가운데 기대작을 골라 소개했다.",
+      "usedBy": []
+    },
+    {
+      "title": "30주년, 파랜드 택틱스가 돌아온다? 우리가 좋아했던 그 게임, 일본에선 왜 ‘파랜드 사가’였을까?",
+      "displayName": "게임잡지 GTOPIA",
+      "url": "https://www.youtube.com/watch?v=fEQjKmMCl8I",
+      "timestamp": "2026-11-26T17:00:09+09:00",
+      "engagement": {
+        "views": 329485,
+        "likes": 871,
+        "replies": 462
+      },
+      "text": "30주년 소식을 계기로 파랜드 사가의 국내 이름과 원작을 돌아본다.",
+      "usedBy": []
+    },
+    {
+      "title": "GTA 6의 고티를 막을 게임이 있을까? 2026 TGA 올해의 게임 후보 6편 분석! (feat. 붉은 사막은 ㅇㄷ?)",
+      "displayName": "게임잡지 GTOPIA",
+      "url": "https://www.youtube.com/watch?v=Kum0ttdd8M8",
+      "timestamp": "2026-11-25T16:00:33+09:00",
+      "engagement": {
+        "views": 11835,
+        "likes": 44,
+        "replies": 93
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "이건 당장 사도 됩니다. 명작입니다.┃-90%까지 스팀할인 추천",
+      "displayName": "말 많은 게이머 듀리",
+      "url": "https://www.youtube.com/watch?v=zOXI9361S9M",
+      "timestamp": "2026-12-01T14:28:16+09:00",
+      "engagement": {
+        "views": 1302,
+        "likes": 58,
+        "replies": 5
+      },
+      "text": "할인 중인 게임을 소개한 12월 1일 표본. 시간차가 커 지난주 게시물과 조회 성과를 직접 비교하지 않는다.",
+      "usedBy": []
+    },
+    {
+      "title": "눈이 즐거운 2027년! 대세는 결국 미남미녀 캐릭터들로┃2027스팀신작 모음",
+      "displayName": "말 많은 게이머 듀리",
+      "url": "https://www.youtube.com/watch?v=9wMsUM1fclI",
+      "timestamp": "2026-11-30T13:35:51+09:00",
+      "engagement": {
+        "views": 49926,
+        "likes": 361,
+        "replies": 115
+      },
+      "text": "2027년 스팀 신작을 캐릭터 외형의 관점으로 묶은 영상. 제목 속 유행 판단은 채널의 해석이다.",
+      "usedBy": [
+        "character-silhouette-gameplay"
+      ]
+    },
+    {
+      "title": "아무도 안해서 나만 하는 핵꿀잼 2D-소울라이크┃숨은명작 발굴",
+      "displayName": "말 많은 게이머 듀리",
+      "url": "https://www.youtube.com/watch?v=G365WZ5Uri0",
+      "timestamp": "2026-11-29T20:03:33+09:00",
+      "engagement": {
+        "views": 32309,
+        "likes": 196,
+        "replies": 17
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "겜잘알 대한민국 아저씨들이 해냈다.┃숨은명작 발굴",
+      "displayName": "말 많은 게이머 듀리",
+      "url": "https://www.youtube.com/watch?v=8myrcGaeg0A",
+      "timestamp": "2026-11-28T12:24:27+09:00",
+      "engagement": {
+        "views": 142908,
+        "likes": 637,
+        "replies": 81
+      },
+      "text": "듀리의 ‘숨은명작 발굴’ 시리즈 영상이다.",
+      "usedBy": []
+    },
+    {
+      "title": "블랙프라이데이 가격이 박살난 '영화같은 게임들'┃무료배포, 스팀할인 추천 모음",
+      "displayName": "말 많은 게이머 듀리",
+      "url": "https://www.youtube.com/watch?v=2VUHtK4HEx4",
+      "timestamp": "2026-11-27T14:23:36+09:00",
+      "engagement": {
+        "views": 70248,
+        "likes": 441,
+        "replies": 35
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "무료전환까지!? \"할 거 없을 때 딱이다.\"┃12월 스팀신작 모음",
+      "displayName": "말 많은 게이머 듀리",
+      "url": "https://www.youtube.com/watch?v=PHL1svIR8b4",
+      "timestamp": "2026-11-25T14:52:31+09:00",
+      "engagement": {
+        "views": 71210,
+        "likes": 550,
+        "replies": 43
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "GTA6를 더욱 편하게 할 수 있는 15가지의 꿀팁들",
+      "displayName": "겜밤",
+      "url": "https://www.youtube.com/watch?v=vRy2vm4BDQE",
+      "timestamp": "2026-11-30T00:14:35+09:00",
+      "engagement": {
+        "likes": 0
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "대규모의 좀비들을 막고 LA을 탈환해야하는 미친 인디 게임 ㅋㅋ [Ebbtide]",
+      "displayName": "겜밤",
+      "url": "https://www.youtube.com/watch?v=RVAHE1Zrt2A",
+      "timestamp": "2026-11-29T19:00:03+09:00",
+      "engagement": {
+        "views": 85798,
+        "likes": 487,
+        "replies": 102
+      },
+      "text": "겜밤의 Ebbtide 소개 영상. 개발사 스토어 페이지와 연결되는 국내 인디게임 발견 사례.",
+      "usedBy": []
+    },
+    {
+      "title": "본격적인 범죄의 시작 I GTA6 챕터 2 몰아보기",
+      "displayName": "겜밤",
+      "url": "https://www.youtube.com/watch?v=LtZhPmwO5jE",
+      "timestamp": "2026-11-27T19:00:09+09:00",
+      "engagement": {
+        "views": 541,
+        "likes": 11
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "한때 대표 게임 개발사였던 너티독은 어쩌다 몰락하게 되었을까?",
+      "displayName": "겜밤",
+      "url": "https://www.youtube.com/watch?v=SJIzpcHC7UY",
+      "timestamp": "2026-11-26T19:00:03+09:00",
+      "engagement": {
+        "views": 88263,
+        "likes": 342,
+        "replies": 251
+      },
+      "text": "너티독의 변화와 최근 행보를 다룬 채널의 논평이다.",
+      "usedBy": []
+    },
+    {
+      "title": "2026년 마지막을 장식할 게임 작품들 라인업도 미쳤습니다 ㄷㄷ",
+      "displayName": "겜밤",
+      "url": "https://www.youtube.com/watch?v=UdzoAh2wH6c",
+      "timestamp": "2026-11-25T19:00:25+09:00",
+      "engagement": {
+        "views": 788,
+        "likes": 8
+      },
+      "text": "",
+      "usedBy": []
+    },
+    {
+      "title": "닉시 하이페리온 3 기본형과 울트라 컨트롤러 리뷰 l 닌텐도 스위치 2 조이콘 패드 호환으로 괜찮을까",
+      "displayName": "우주플레이홈",
+      "url": "https://www.youtube.com/watch?v=A4o9I7F73t8",
+      "timestamp": "2026-11-26T23:03:42+09:00",
+      "engagement": {
+        "views": 12021,
+        "likes": 65,
+        "replies": 54
+      },
+      "text": "",
+      "usedBy": []
+    }
+  ],
+  "schemaVersion": 2
+}
